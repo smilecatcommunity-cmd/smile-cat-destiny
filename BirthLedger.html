@@ -1,0 +1,1012 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1033">
+  <meta name="description" content="กรอกวัน เวลา และสถานที่เกิดเพื่อผูกดวงและคำนวณดาวใจ 84 แบบ">
+  <title>เปิดสมุดดาวใจ · Smile Cat Destiny</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&amp;family=Noto+Serif+Thai:wght@600;700&amp;display=swap" rel="stylesheet">
+  <style data-stitch-css-vh="85ea4aa83a39ed45===
+    :root { color-scheme: dark; font-family: &#34;Noto Sans Thai&#34;, Tahoma, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 300px; min-height: 100vh; background: #080b27; color: #fff5d6; }
+    body::before { content: &#34;&#34;; position: fixed; inset: -30px; background: url(&#34;https://lh3.googleusercontent.com/aida/ALJJyrDjDn97ow1AHMNwKZsHftzx9iX3dvByRhPRdJhPUzOcW8L7fI_-5Ox_wbtFBpTP4b4S3KSHH3D7bfciCJ19cSjZ2knXQM1dmj1pGMjQ1o123cb-lshtsqqTNZWxdH35LSlw9OMgeFrQGq3zBnafdbzmijMdDNB7EJfcCRwgxlOqCXItLL8TMI2vOfAjgSRNtAHzHm7qabDDkwviMiuLnvFoEqP9MMH7nEX72mia1fYM84ntJHH_PM5vPQs&#34;) center / cover no-repeat; filter: blur(24px) brightness(.32); z-index: -1; }
+    main { min-height: 100vh; display: grid; place-items: center; }
+    .scene { position: relative; isolation: isolate; width: min(100%, 480px); height: max(177.68vw, 680px); max-height: 853px; overflow: hidden; box-shadow: 0 0 60px #050615b8; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; user-select: none; pointer-events: none; }
+    h1 { position: absolute; top: 35.6%; left: 9%; width: 82%; margin: 0; text-align: center; font: 700 clamp(21px, 5.1vw, 28px)/1.25 &#34;Noto Serif Thai&#34;, Georgia, serif; color: #ffdea0; text-shadow: 0 2px 9px #11071b, 0 0 10px #a6773b; }
+    .intro { position: absolute; top: 39.4%; left: 11%; width: 78%; margin: 0; text-align: center; color: #f4e5ca; font-size: clamp(12px, 3vw, 15px); line-height: 1.4; text-shadow: 0 2px 5px #06051e; }
+    .message { position: absolute; top: 42.6%; left: 11%; width: 78%; margin: 0; text-align: center; font-size: clamp(11px, 2.8vw, 13px); color: #ffdda5; line-height: 1.25; text-shadow: 0 2px 5px #09051d; z-index: 5; }
+    .message:not(:empty) { padding: 4px 10px; border-radius: 999px; background: rgba(17, 13, 42, 0.92); border: 1px solid #ffdda5; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55); }
+    .field { position: absolute; height: max(5.4%, 44px); display: flex; flex-direction: column; justify-content: center; padding: 2px 11px; border-radius: 20px; background: #110d2a18; }
+    .field:focus-within { background: #1a1439a9; outline: 2px solid #fff0b3; outline-offset: -1px; box-shadow: 0 0 19px #ffcc7788; }
+    .field label { display: block; font-size: clamp(11px, 2.8vw, 13px); line-height: 1.2; color: #e5c99e; white-space: nowrap; }
+    .field input, .field select { width: 100%; border: 0; outline: 0; padding: 0; margin: 0; background: transparent; color: #fff5de; font: 500 clamp(14px, 3.8vw, 18px)/1.2 &#34;Noto Sans Thai&#34;, Tahoma, sans-serif; min-width: 0; }
+    .field input::placeholder { color: #bdb3bb; opacity: 1; }
+    .field select { appearance: none; padding-right: 16px; cursor: pointer; }
+    .field select:invalid { color: #bdb3bb; }
+    .field select option { background: #211536; color: #fff5de; }
+    .field.day::after, .field.month::after, .field.province::after { content: &#34;⌄&#34;; position: absolute; right: 12px; bottom: 7px; font-size: 19px; pointer-events: none; color: #efd5a0; }
+    .day { left: 11.6%; top: 46.8%; width: 36.9%; }
+    .month { left: 51.4%; top: 46.8%; width: 36.9%; }
+    .year { left: 11.6%; top: 54.1%; width: 76.8%; }
+    .time { left: 11.6%; top: 61.5%; width: 76.8%; }
+    .province { left: 11.6%; top: 68.9%; width: 76.8%; }
+    button { font: inherit; cursor: pointer; }
+    .submit { position: absolute; top: 77%; left: 18%; width: 64%; height: 8%; min-height: 54px; border: 0; border-radius: 999px; background: transparent; color: #3e1c15; font-size: clamp(18px, 5vw, 24px); font-weight: 800; text-shadow: 0 1px #fff2bf; z-index: 4; }
+    .submit:hover, .submit:focus-visible { outline: 2px solid #fff5c8; outline-offset: 2px; box-shadow: 0 0 25px #ffd273; }
+    .back { position: absolute; top: 2.3%; left: 5%; width: 11%; height: 6%; display: block; border: 0; border-radius: 50%; background: transparent; color: transparent; text-decoration: none; }
+    .back:focus-visible { outline: 3px solid white; }
+    .fineprint { position: absolute; bottom: 7.1%; left: 15%; width: 70%; text-align: center; margin: 0; font-size: clamp(11px, 2.8vw, 13px); color: #d9cee7; text-shadow: 0 2px 6px #090922; }
+    @media (max-width: 360px) { .scene { height: 740px; } .intro { top: 39.8%; } .message { top: 43.8%; } }
+    @media (min-width: 481px) { .scene { height: 853px; } }
+    @media (prefers-reduced-motion: no-preference) { .submit { transition: box-shadow .2s ease, transform .2s ease; } .submit:active { transform: scale(.98); } }
+    dialog#result-dialog {
+      width: min(calc(100% - 28px), 440px); max-height: 86vh; overflow: auto;
+      margin: auto; padding: 0; color: #fff5d6; background: linear-gradient(180deg, #12183d 0%, #090d27 100%);
+      border: 1.5px solid #dbad55; border-radius: 24px; box-shadow: 0 24px 80px #000d, 0 0 32px rgba(255, 210, 115, 0.22);
+    }
+    dialog#result-dialog::backdrop { background: rgba(3, 6, 22, 0.78); backdrop-filter: blur(6px); }
+    .result-sheet { position: relative; padding: 24px 20px 22px; display: flex; flex-direction: column; gap: 12px; }
+    .result-close {
+      position: absolute; right: 12px; top: 12px; width: 38px; height: 38px; border-radius: 50%;
+      border: 1px solid #a88754; background: #1d2248; color: #ffdea0; font-size: 22px; line-height: 1;
+    }
+    .result-eyebrow { margin: 0; text-align: center; color: #e5c99e; font-size: 13px; letter-spacing: 0.04em; }
+    .result-title { margin: 0; text-align: center; color: #ffdea0; font: 700 clamp(24px, 5.5vw, 30px)/1.25 &#34;Noto Serif Thai&#34;, Georgia, serif; text-shadow: 0 2px 10px rgba(255, 210, 115, 0.25); }
+    .result-meta { margin: 0; text-align: center; color: #f4e5ca; font-size: 15px; }
+    .result-cta {
+      display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; border-radius: 999px;
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 55%, #d99d43 100%); color: #3e1c15;
+      font-weight: 800; font-size: 17px; text-decoration: none; border: 1px solid rgba(255, 242, 191, 0.85);
+      box-shadow: 0 0 22px rgba(255, 210, 115, 0.42);
+    }
+    .calc-details {
+      border: 1px solid rgba(168, 135, 84, 0.55); border-radius: 16px; background: rgba(11, 16, 51, 0.72);
+      padding: 10px 14px; font-size: 13px; line-height: 1.55; color: #f4e5ca;
+    }
+    .calc-details summary { cursor: pointer; font-weight: 700; color: #ffdea0; list-style: none; display: flex; align-items: center; justify-content: space-between; }
+    .calc-details summary::-webkit-details-marker { display: none; }
+    .calc-details summary::after { content: &#34;⌄&#34;; font-size: 16px; color: #efd5a0; transition: transform .2s ease; }
+    .calc-details[open] summary::after { transform: rotate(180deg); }
+    .calc-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(168, 135, 84, 0.35); display: flex; flex-direction: column; gap: 6px; }
+    .calc-body p { margin: 0; }
+    .calc-planets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 10px; margin-top: 4px; font-size: 12px; color: #e5c99e; }
+    .hidden { display: none !important; }
+    .detail-view {
+      position: relative; isolation: isolate; width: min(100%, 480px); min-height: 853px;
+      overflow: hidden; border-left: 1px solid rgba(168, 135, 84, 0.6); border-right: 1px solid rgba(168, 135, 84, 0.6);
+      box-shadow: 0 25px 50px -12px rgba(5, 10, 45, 0.9);
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 20px 16px 16px; gap: 10px; background: #080b27;
+    }
+    .detail-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; transform: scale(1.05); user-select: none; pointer-events: none; z-index: -2; }
+    .detail-nebula { position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(255, 210, 115, 0.18) 0%, rgba(11, 16, 51, 0.72) 45%, rgba(5, 10, 45, 0.94) 100%); z-index: -1; pointer-events: none; }
+    .detail-border { position: absolute; inset: 12px; border-radius: 16px; border: 1px solid rgba(168, 135, 84, 0.25); z-index: -1; pointer-events: none; }
+    .detail-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 4px; }
+    .detail-icon-btn {
+      display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px;
+      background: linear-gradient(180deg, rgba(43, 34, 72, 0.95) 0%, rgba(20, 16, 43, 0.95) 100%);
+      color: #ffdea0; border: 1px solid rgba(255, 222, 160, 0.7); font-size: 20px; line-height: 1;
+      box-shadow: 0 0 16px rgba(255, 210, 115, 0.28), inset 0 1px 0 rgba(255, 242, 191, 0.25);
+    }
+    .detail-title-wrap { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; }
+    .detail-eyebrow { font-size: 12px; color: rgba(255, 222, 160, 0.9); letter-spacing: 0.04em; text-shadow: 0 1px 6px rgba(5, 10, 45, 0.95); }
+    .detail-heading { margin: 0; font: 700 24px/1.2 &#34;Noto Serif Thai&#34;, Georgia, serif; color: #ffdea0; text-shadow: 0 2px 12px rgba(255, 210, 115, 0.28); font-variant-numeric: tabular-nums; }
+    .detail-calc-sub { margin: 0; font-size: 12px; color: #e5c99e; }
+    .detail-badge {
+      display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 10px; border-radius: 999px;
+      background: linear-gradient(180deg, #3b2b14 0%, #241a0c 100%); border: 2px solid rgba(255, 222, 160, 0.8);
+      color: #ffdea0; font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums;
+      box-shadow: 0 0 18px rgba(255, 210, 115, 0.3);
+    }
+    .detail-divider { display: flex; align-items: center; gap: 8px; padding: 0 12px; opacity: 0.8; }
+    .detail-divider-line-l { height: 1px; flex: 1; background: linear-gradient(to right, transparent, rgba(168, 135, 84, 0.7), #a88754); }
+    .detail-divider-line-r { height: 1px; flex: 1; background: linear-gradient(to left, transparent, rgba(168, 135, 84, 0.7), #a88754); }
+    .detail-tabs {
+      display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 6px; border-radius: 999px;
+      background: rgba(10, 13, 38, 0.9); border: 1px solid rgba(168, 135, 84, 0.75);
+      box-shadow: 0 0 24px rgba(5, 10, 45, 0.9), inset 0 1px 0 rgba(255, 222, 160, 0.12);
+    }
+    .detail-tab {
+      min-height: 38px; padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap;
+      border: 1px solid rgba(168, 135, 84, 0.45); background: rgba(25, 21, 56, 0.85); color: #fff5d6;
+    }
+    .detail-tab.is-active {
+      font-weight: 700; color: #3e1c15; border-color: rgba(255, 242, 191, 0.8);
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 50%, #d99d43 100%);
+      box-shadow: 0 0 18px rgba(255, 210, 115, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    }
+    .detail-panel { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px 0; }
+    .detail-frame-outer {
+      width: 100%; padding: 8px; border-radius: 16px; background: rgba(5, 10, 45, 0.85);
+      border: 1px solid rgba(168, 135, 84, 0.8); box-shadow: 0 0 40px rgba(255, 210, 115, 0.18), 0 20px 50px rgba(5, 10, 45, 0.95);
+    }
+    .detail-frame-inner { width: 100%; aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden; border: 1px solid rgba(168, 135, 84, 0.6); background: #050a2d; display: flex; align-items: center; justify-content: center; }
+    .detail-frame-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .detail-missing { padding: 20px; text-align: center; font-size: 13px; color: #d6c4a8; }
+    .detail-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; }
+    .detail-nav-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; padding: 8px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 600;
+    }
+    .detail-nav-btn:disabled { opacity: 0.45; pointer-events: none; }
+    .detail-nav-prev {
+      background: linear-gradient(180deg, rgba(43, 34, 72, 0.95) 0%, rgba(20, 16, 43, 0.95) 100%);
+      color: #ffdea0; border: 1px solid rgba(255, 222, 160, 0.7);
+    }
+    .detail-nav-next {
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 50%, #d99d43 100%);
+      color: #3e1c15; font-weight: 700; border: 1px solid rgba(255, 242, 191, 0.8);
+      box-shadow: 0 0 20px rgba(255, 210, 115, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+    .detail-counter { font-size: 12px; color: rgba(255, 222, 160, 0.9); font-variant-numeric: tabular-nums; }
+  ">
+    :root { color-scheme: dark; font-family: "Noto Sans Thai", Tahoma, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 300px; min-height: 884px; background: #080b27; color: #fff5d6; }
+    body::before { content: ""; position: fixed; inset: -30px; background: url("https://lh3.googleusercontent.com/aida/ALJJyrDjDn97ow1AHMNwKZsHftzx9iX3dvByRhPRdJhPUzOcW8L7fI_-5Ox_wbtFBpTP4b4S3KSHH3D7bfciCJ19cSjZ2knXQM1dmj1pGMjQ1o123cb-lshtsqqTNZWxdH35LSlw9OMgeFrQGq3zBnafdbzmijMdDNB7EJfcCRwgxlOqCXItLL8TMI2vOfAjgSRNtAHzHm7qabDDkwviMiuLnvFoEqP9MMH7nEX72mia1fYM84ntJHH_PM5vPQs") center / cover no-repeat; filter: blur(24px) brightness(.32); z-index: -1; }
+    main { min-height: 884px; display: grid; place-items: center; }
+    .scene { position: relative; isolation: isolate; width: min(100%, 480px); height: max(177.68vw, 680px); max-height: 853px; overflow: hidden; box-shadow: 0 0 60px #050615b8; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; user-select: none; pointer-events: none; }
+    h1 { position: absolute; top: 35.6%; left: 9%; width: 82%; margin: 0; text-align: center; font: 700 clamp(21px, 5.1vw, 28px)/1.25 "Noto Serif Thai", Georgia, serif; color: #ffdea0; text-shadow: 0 2px 9px #11071b, 0 0 10px #a6773b; }
+    .intro { position: absolute; top: 39.4%; left: 11%; width: 78%; margin: 0; text-align: center; color: #f4e5ca; font-size: clamp(12px, 3vw, 15px); line-height: 1.4; text-shadow: 0 2px 5px #06051e; }
+    .message { position: absolute; top: 42.6%; left: 11%; width: 78%; margin: 0; text-align: center; font-size: clamp(11px, 2.8vw, 13px); color: #ffdda5; line-height: 1.25; text-shadow: 0 2px 5px #09051d; z-index: 5; }
+    .message:not(:empty) { padding: 4px 10px; border-radius: 999px; background: rgba(17, 13, 42, 0.92); border: 1px solid #ffdda5; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55); }
+    .field { position: absolute; height: max(5.4%, 44px); display: flex; flex-direction: column; justify-content: center; padding: 2px 11px; border-radius: 20px; background: #110d2a18; }
+    .field:focus-within { background: #1a1439a9; outline: 2px solid #fff0b3; outline-offset: -1px; box-shadow: 0 0 19px #ffcc7788; }
+    .field label { display: block; font-size: clamp(11px, 2.8vw, 13px); line-height: 1.2; color: #e5c99e; white-space: nowrap; }
+    .field input, .field select { width: 100%; border: 0; outline: 0; padding: 0; margin: 0; background: transparent; color: #fff5de; font: 500 clamp(14px, 3.8vw, 18px)/1.2 "Noto Sans Thai", Tahoma, sans-serif; min-width: 0; }
+    .field input::placeholder { color: #bdb3bb; opacity: 1; }
+    .field select { appearance: none; padding-right: 16px; cursor: pointer; }
+    .field select:invalid { color: #bdb3bb; }
+    .field select option { background: #211536; color: #fff5de; }
+    .field.day::after, .field.month::after, .field.province::after { content: "⌄"; position: absolute; right: 12px; bottom: 7px; font-size: 19px; pointer-events: none; color: #efd5a0; }
+    .day { left: 11.6%; top: 46.8%; width: 36.9%; }
+    .month { left: 51.4%; top: 46.8%; width: 36.9%; }
+    .year { left: 11.6%; top: 54.1%; width: 76.8%; }
+    .time { left: 11.6%; top: 61.5%; width: 76.8%; }
+    .province { left: 11.6%; top: 68.9%; width: 76.8%; }
+    button { font: inherit; cursor: pointer; }
+    .submit { position: absolute; top: 77%; left: 18%; width: 64%; height: 8%; min-height: 54px; border: 0; border-radius: 999px; background: transparent; color: #3e1c15; font-size: clamp(18px, 5vw, 24px); font-weight: 800; text-shadow: 0 1px #fff2bf; z-index: 4; }
+    .submit:hover, .submit:focus-visible { outline: 2px solid #fff5c8; outline-offset: 2px; box-shadow: 0 0 25px #ffd273; }
+    .back { position: absolute; top: 2.3%; left: 5%; width: 11%; height: 6%; display: block; border: 0; border-radius: 50%; background: transparent; color: transparent; text-decoration: none; }
+    .back:focus-visible { outline: 3px solid white; }
+    .fineprint { position: absolute; bottom: 7.1%; left: 15%; width: 70%; text-align: center; margin: 0; font-size: clamp(11px, 2.8vw, 13px); color: #d9cee7; text-shadow: 0 2px 6px #090922; }
+    @media (max-width: 360px) { .scene { height: 740px; } .intro { top: 39.8%; } .message { top: 43.8%; } }
+    @media (min-width: 481px) { .scene { height: 853px; } }
+    @media (prefers-reduced-motion: no-preference) { .submit { transition: box-shadow .2s ease, transform .2s ease; } .submit:active { transform: scale(.98); } }
+    dialog#result-dialog {
+      width: min(calc(100% - 28px), 440px); max-height: 760px; overflow: auto;
+      margin: auto; padding: 0; color: #fff5d6; background: linear-gradient(180deg, #12183d 0%, #090d27 100%);
+      border: 1.5px solid #dbad55; border-radius: 24px; box-shadow: 0 24px 80px #000d, 0 0 32px rgba(255, 210, 115, 0.22);
+    }
+    dialog#result-dialog::backdrop { background: rgba(3, 6, 22, 0.78); backdrop-filter: blur(6px); }
+    .result-sheet { position: relative; padding: 24px 20px 22px; display: flex; flex-direction: column; gap: 12px; }
+    .result-close {
+      position: absolute; right: 12px; top: 12px; width: 38px; height: 38px; border-radius: 50%;
+      border: 1px solid #a88754; background: #1d2248; color: #ffdea0; font-size: 22px; line-height: 1;
+    }
+    .result-eyebrow { margin: 0; text-align: center; color: #e5c99e; font-size: 13px; letter-spacing: 0.04em; }
+    .result-title { margin: 0; text-align: center; color: #ffdea0; font: 700 clamp(24px, 5.5vw, 30px)/1.25 "Noto Serif Thai", Georgia, serif; text-shadow: 0 2px 10px rgba(255, 210, 115, 0.25); }
+    .result-meta { margin: 0; text-align: center; color: #f4e5ca; font-size: 15px; }
+    .result-cta {
+      display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; border-radius: 999px;
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 55%, #d99d43 100%); color: #3e1c15;
+      font-weight: 800; font-size: 17px; text-decoration: none; border: 1px solid rgba(255, 242, 191, 0.85);
+      box-shadow: 0 0 22px rgba(255, 210, 115, 0.42);
+    }
+    .calc-details {
+      border: 1px solid rgba(168, 135, 84, 0.55); border-radius: 16px; background: rgba(11, 16, 51, 0.72);
+      padding: 10px 14px; font-size: 13px; line-height: 1.55; color: #f4e5ca;
+    }
+    .calc-details summary { cursor: pointer; font-weight: 700; color: #ffdea0; list-style: none; display: flex; align-items: center; justify-content: space-between; }
+    .calc-details summary::-webkit-details-marker { display: none; }
+    .calc-details summary::after { content: "⌄"; font-size: 16px; color: #efd5a0; transition: transform .2s ease; }
+    .calc-details[open] summary::after { transform: rotate(180deg); }
+    .calc-body { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(168, 135, 84, 0.35); display: flex; flex-direction: column; gap: 6px; }
+    .calc-body p { margin: 0; }
+    .calc-planets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 10px; margin-top: 4px; font-size: 12px; color: #e5c99e; }
+    .hidden { display: none !important; }
+    .detail-view {
+      position: relative; isolation: isolate; width: min(100%, 480px); min-height: 853px;
+      overflow: hidden; border-left: 1px solid rgba(168, 135, 84, 0.6); border-right: 1px solid rgba(168, 135, 84, 0.6);
+      box-shadow: 0 25px 50px -12px rgba(5, 10, 45, 0.9);
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 20px 16px 16px; gap: 10px; background: #080b27;
+    }
+    .detail-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; transform: scale(1.05); user-select: none; pointer-events: none; z-index: -2; }
+    .detail-nebula { position: absolute; inset: 0; background: radial-gradient(circle at 50% 46%, rgba(255, 210, 115, 0.18) 0%, rgba(11, 16, 51, 0.72) 45%, rgba(5, 10, 45, 0.94) 100%); z-index: -1; pointer-events: none; }
+    .detail-border { position: absolute; inset: 12px; border-radius: 16px; border: 1px solid rgba(168, 135, 84, 0.25); z-index: -1; pointer-events: none; }
+    .detail-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 4px; }
+    .detail-icon-btn {
+      display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px;
+      background: linear-gradient(180deg, rgba(43, 34, 72, 0.95) 0%, rgba(20, 16, 43, 0.95) 100%);
+      color: #ffdea0; border: 1px solid rgba(255, 222, 160, 0.7); font-size: 20px; line-height: 1;
+      box-shadow: 0 0 16px rgba(255, 210, 115, 0.28), inset 0 1px 0 rgba(255, 242, 191, 0.25);
+    }
+    .detail-title-wrap { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; }
+    .detail-eyebrow { font-size: 12px; color: rgba(255, 222, 160, 0.9); letter-spacing: 0.04em; text-shadow: 0 1px 6px rgba(5, 10, 45, 0.95); }
+    .detail-heading { margin: 0; font: 700 24px/1.2 "Noto Serif Thai", Georgia, serif; color: #ffdea0; text-shadow: 0 2px 12px rgba(255, 210, 115, 0.28); font-variant-numeric: tabular-nums; }
+    .detail-calc-sub { margin: 0; font-size: 12px; color: #e5c99e; }
+    .detail-badge {
+      display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 10px; border-radius: 999px;
+      background: linear-gradient(180deg, #3b2b14 0%, #241a0c 100%); border: 2px solid rgba(255, 222, 160, 0.8);
+      color: #ffdea0; font-weight: 700; font-size: 14px; font-variant-numeric: tabular-nums;
+      box-shadow: 0 0 18px rgba(255, 210, 115, 0.3);
+    }
+    .detail-divider { display: flex; align-items: center; gap: 8px; padding: 0 12px; opacity: 0.8; }
+    .detail-divider-line-l { height: 1px; flex: 1; background: linear-gradient(to right, transparent, rgba(168, 135, 84, 0.7), #a88754); }
+    .detail-divider-line-r { height: 1px; flex: 1; background: linear-gradient(to left, transparent, rgba(168, 135, 84, 0.7), #a88754); }
+    .detail-tabs {
+      display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 6px; border-radius: 999px;
+      background: rgba(10, 13, 38, 0.9); border: 1px solid rgba(168, 135, 84, 0.75);
+      box-shadow: 0 0 24px rgba(5, 10, 45, 0.9), inset 0 1px 0 rgba(255, 222, 160, 0.12);
+    }
+    .detail-tab {
+      min-height: 38px; padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap;
+      border: 1px solid rgba(168, 135, 84, 0.45); background: rgba(25, 21, 56, 0.85); color: #fff5d6;
+    }
+    .detail-tab.is-active {
+      font-weight: 700; color: #3e1c15; border-color: rgba(255, 242, 191, 0.8);
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 50%, #d99d43 100%);
+      box-shadow: 0 0 18px rgba(255, 210, 115, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    }
+    .detail-panel { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px 0; }
+    .detail-frame-outer {
+      width: 100%; padding: 8px; border-radius: 16px; background: rgba(5, 10, 45, 0.85);
+      border: 1px solid rgba(168, 135, 84, 0.8); box-shadow: 0 0 40px rgba(255, 210, 115, 0.18), 0 20px 50px rgba(5, 10, 45, 0.95);
+    }
+    .detail-frame-inner { width: 100%; aspect-ratio: 4 / 5; border-radius: 12px; overflow: hidden; border: 1px solid rgba(168, 135, 84, 0.6); background: #050a2d; display: flex; align-items: center; justify-content: center; }
+    .detail-frame-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .detail-missing { padding: 20px; text-align: center; font-size: 13px; color: #d6c4a8; }
+    .detail-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; }
+    .detail-nav-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; padding: 8px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 600;
+    }
+    .detail-nav-btn:disabled { opacity: 0.45; pointer-events: none; }
+    .detail-nav-prev {
+      background: linear-gradient(180deg, rgba(43, 34, 72, 0.95) 0%, rgba(20, 16, 43, 0.95) 100%);
+      color: #ffdea0; border: 1px solid rgba(255, 222, 160, 0.7);
+    }
+    .detail-nav-next {
+      background: linear-gradient(180deg, #ffebbb 0%, #f3c974 50%, #d99d43 100%);
+      color: #3e1c15; font-weight: 700; border: 1px solid rgba(255, 242, 191, 0.8);
+      box-shadow: 0 0 20px rgba(255, 210, 115, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+    .detail-counter { font-size: 12px; color: rgba(255, 222, 160, 0.9); font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <main>
+    <section id="birth-ledger-view" class="scene" aria-labelledby="title">
+      <img class="art" src="https://lh3.googleusercontent.com/aida/ALJJyrDjDn97ow1AHMNwKZsHftzx9iX3dvByRhPRdJhPUzOcW8L7fI_-5Ox_wbtFBpTP4b4S3KSHH3D7bfciCJ19cSjZ2knXQM1dmj1pGMjQ1o123cb-lshtsqqTNZWxdH35LSlw9OMgeFrQGq3zBnafdbzmijMdDNB7EJfcCRwgxlOqCXItLL8TMI2vOfAjgSRNtAHzHm7qabDDkwviMiuLnvFoEqP9MMH7nEX72mia1fYM84ntJHH_PM5vPQs" alt="มิดไนท์ แมวดำสวมผ้าคลุมดาว ยืนข้างสมุดดวงดาวในห้องหอดูดาวแฟนตาซี">
+      <a class="back" href="../home/Home.html" aria-label="กลับหน้าแรก">กลับหน้าแรก</a>
+      <h1 id="title">เปิดสมุดดาวใจของคุณ</h1>
+      <p class="intro">บอกวัน เวลา และสถานที่เกิดให้มิดไนท์รู้จักคุณ ✦</p>
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+      <form id="birth-form" novalidate>
+        <div class="field day"><label for="day">วันที่</label><select id="day" name="day" required><option value selected disabled>เลือกวัน</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option></select></div>
+        <div class="field month"><label for="month">เดือน</label><select id="month" name="month" required><option value selected disabled>เลือกเดือน</option><option value="1">มกราคม</option><option value="2">กุมภาพันธ์</option><option value="3">มีนาคม</option><option value="4">เมษายน</option><option value="5">พฤษภาคม</option><option value="6">มิถุนายน</option><option value="7">กรกฎาคม</option><option value="8">สิงหาคม</option><option value="9">กันยายน</option><option value="10">ตุลาคม</option><option value="11">พฤศจิกายน</option><option value="12">ธันวาคม</option></select></div>
+        <div class="field year"><label for="year">ปีเกิด พ.ศ.</label><input id="year" name="year" type="text" inputmode="numeric" placeholder="เช่น 2537" required></div>
+        <div class="field time"><label for="time">เวลาเกิด</label><input id="time" name="time" type="text" inputmode="numeric" placeholder="เช่น 14:30" required></div>
+        <div class="field province"><label for="province">จังหวัดที่เกิด</label><select id="province" name="province" required><option value selected disabled>เลือกจังหวัด</option><option value="กรุงเทพมหานคร">กรุงเทพมหานคร</option><option value="กระบี่">กระบี่</option><option value="กาญจนบุรี">กาญจนบุรี</option><option value="กาฬสินธุ์">กาฬสินธุ์</option><option value="กำแพงเพชร">กำแพงเพชร</option><option value="ขอนแก่น">ขอนแก่น</option><option value="จันทบุรี">จันทบุรี</option><option value="ฉะเชิงเทรา">ฉะเชิงเทรา</option><option value="ชลบุรี">ชลบุรี</option><option value="ชัยนาท">ชัยนาท</option><option value="ชัยภูมิ">ชัยภูมิ</option><option value="ชุมพร">ชุมพร</option><option value="เชียงราย">เชียงราย</option><option value="เชียงใหม่">เชียงใหม่</option><option value="ตรัง">ตรัง</option><option value="ตราด">ตราด</option><option value="ตาก">ตาก</option><option value="นครนายก">นครนายก</option><option value="นครปฐม">นครปฐม</option><option value="นครพนม">นครพนม</option><option value="นครราชสีมา">นครราชสีมา</option><option value="นครศรีธรรมราช">นครศรีธรรมราช</option><option value="นครสวรรค์">นครสวรรค์</option><option value="นนทบุรี">นนทบุรี</option><option value="นราธิวาส">นราธิวาส</option><option value="น่าน">น่าน</option><option value="บึงกาฬ">บึงกาฬ</option><option value="บุรีรัมย์">บุรีรัมย์</option><option value="ปทุมธานี">ปทุมธานี</option><option value="ประจวบคีรีขันธ์">ประจวบคีรีขันธ์</option><option value="ปราจีนบุรี">ปราจีนบุรี</option><option value="ปัตตานี">ปัตตานี</option><option value="พระนครศรีอยุธยา">พระนครศรีอยุธยา</option><option value="พะเยา">พะเยา</option><option value="พังงา">พังงา</option><option value="พัทลุง">พัทลุง</option><option value="พิจิตร">พิจิตร</option><option value="พิษณุโลก">พิษณุโลก</option><option value="เพชรบุรี">เพชรบุรี</option><option value="เพชรบูรณ์">เพชรบูรณ์</option><option value="แพร่">แพร่</option><option value="ภูเก็ต">ภูเก็ต</option><option value="มหาสารคาม">มหาสารคาม</option><option value="มุกดาหาร">มุกดาหาร</option><option value="แม่ฮ่องสอน">แม่ฮ่องสอน</option><option value="ยโสธร">ยโสธร</option><option value="ยะลา">ยะลา</option><option value="ร้อยเอ็ด">ร้อยเอ็ด</option><option value="ระนอง">ระนอง</option><option value="ระยอง">ระยอง</option><option value="ราชบุรี">ราชบุรี</option><option value="ลพบุรี">ลพบุรี</option><option value="ลำปาง">ลำปาง</option><option value="ลำพูน">ลำพูน</option><option value="เลย">เลย</option><option value="ศรีสะเกษ">ศรีสะเกษ</option><option value="สกลนคร">สกลนคร</option><option value="สงขลา">สงขลา</option><option value="สตูล">สตูล</option><option value="สมุทรปราการ">สมุทรปราการ</option><option value="สมุทรสงคราม">สมุทรสงคราม</option><option value="สมุทรสาคร">สมุทรสาคร</option><option value="สระแก้ว">สระแก้ว</option><option value="สระบุรี">สระบุรี</option><option value="สิงห์บุรี">สิงห์บุรี</option><option value="สุโขทัย">สุโขทัย</option><option value="สุพรรณบุรี">สุพรรณบุรี</option><option value="สุราษฎร์ธานี">สุราษฎร์ธานี</option><option value="สุรินทร์">สุรินทร์</option><option value="หนองคาย">หนองคาย</option><option value="หนองบัวลำภู">หนองบัวลำภู</option><option value="อ่างทอง">อ่างทอง</option><option value="อำนาจเจริญ">อำนาจเจริญ</option><option value="อุดรธานี">อุดรธานี</option><option value="อุตรดิตถ์">อุตรดิตถ์</option><option value="อุทัยธานี">อุทัยธานี</option><option value="อุบลราชธานี">อุบลราชธานี</option></select></div>
+        <button id="submit-btn" class="submit" type="button">ค้นหาดาวใจของฉัน ✦</button>
+      </form>
+      <a id="auto-nav" href="../star-detail/StarDetail.html?id=1" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" aria-hidden="true" tabindex="-1"></a>
+    </section>
+
+    <section id="birth-detail-view" class="detail-view hidden" aria-labelledby="detail-title">
+      <img class="detail-bg" src="https://lh3.googleusercontent.com/aida/ALJJyrA0HBjsNJe80XPYOkCw_-MbKfRTuVyhcEvcWIOOp7f47ZVW3gX_RdFGYevQyeswvOkOpVMHxAu7HUW4rkLOv_nVyYFJ2o3oDMZrahiOUs7MwVx2ylXqqCgBwSzC0nsp7hMXNU90bcB2oP24M6pLButnZZ2LSTVZCtyX7xoNTXW8lbUJApVEFBEHwBW2nMWM-prtkMRwV5wnX6CbdAn7ue1-WBknoJEsuwRtUNxp66DexH1yB6wExoLvGag" alt aria-hidden="true">
+      <div class="detail-nebula" aria-hidden="true"></div>
+      <div class="detail-border" aria-hidden="true"></div>
+
+      <header class="detail-header">
+        <button id="back-to-form" type="button" class="detail-icon-btn" aria-label="กลับไปแก้ข้อมูลวันเกิด">←</button>
+        <div class="detail-title-wrap">
+          <span class="detail-eyebrow">✦ Smile Cat Destiny ✦</span>
+          <h2 id="detail-title" class="detail-heading">ดาวใจแบบที่ 01</h2>
+          <p id="detail-calc-sub" class="detail-calc-sub"></p>
+        </div>
+        <span id="card-badge" class="detail-badge">01</span>
+      </header>
+
+      <div class="detail-divider" aria-hidden="true">
+        <span class="detail-divider-line-l"></span>
+        <span style="color:#ffdea0;font-size:11px;line-height:1">✦</span>
+        <span class="detail-divider-line-r"></span>
+      </div>
+
+      <nav class="detail-tabs" aria-label="หน้ารายละเอียดดาวใจ" role="tablist">
+        <button type="button" role="tab" data-tab="front" aria-selected="true" class="detail-tab is-active">หน้าการ์ด</button>
+        <button type="button" role="tab" data-tab="what" aria-selected="false" class="detail-tab">ถืออะไร</button>
+        <button type="button" role="tab" data-tab="how" aria-selected="false" class="detail-tab">วิธีถือ</button>
+        <button type="button" role="tab" data-tab="active" aria-selected="false" class="detail-tab">เมื่อดาวใจทำงาน</button>
+      </nav>
+
+      <div id="panel-front" role="tabpanel" class="detail-panel">
+        <div class="detail-frame-outer">
+          <div class="detail-frame-inner">
+            <img id="card-artwork" alt="หน้าการ์ดดาวใจ">
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-what" role="tabpanel" class="detail-panel hidden">
+        <div class="detail-frame-outer">
+          <div class="detail-frame-inner">
+            <img id="what-artwork" alt="ถืออะไร">
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-how" role="tabpanel" class="detail-panel hidden">
+        <div class="detail-frame-outer">
+          <div class="detail-frame-inner">
+            <img id="how-artwork" alt="วิธีถือ">
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-active" role="tabpanel" class="detail-panel hidden">
+        <div class="detail-frame-outer">
+          <div class="detail-frame-inner">
+            <img id="active-artwork" alt="เมื่อดาวใจทำงาน">
+          </div>
+        </div>
+      </div>
+
+      <footer class="detail-footer">
+        <button id="prev-card" type="button" class="detail-nav-btn detail-nav-prev">‹ แบบก่อนหน้า</button>
+        <span class="detail-counter">✦ <span id="footer-counter">01</span> / 84 ✦</span>
+        <button id="next-card" type="button" class="detail-nav-btn detail-nav-next">แบบถัดไป ›</button>
+      </footer>
+    </section>
+  </main>
+
+  <dialog id="result-dialog" aria-labelledby="result-title">
+    <div class="result-sheet">
+      <button class="result-close" type="button" id="result-close" aria-label="ปิดหน้าต่างผลลัพธ์">×</button>
+      <p class="result-eyebrow">สมุดดาวใจ 84 แบบ ✦</p>
+      <h2 class="result-title" id="result-title">ดาวใจแบบที่ 01</h2>
+      <p class="result-meta" id="result-meta"></p>
+      <a class="result-cta" id="result-cta" href="../star-detail/StarDetail.html?id=1">เปิดอ่านเรื่องราว ✦</a>
+      <details class="calc-details" id="calc-details">
+        <summary>ดูรายละเอียดขั้นคำนวณ (เทียบแอปพลโชติ B)</summary>
+        <div class="calc-body" id="calc-body"></div>
+      </details>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="bba0431633a9e353===../../uploads/line_album_84-_261211_84-dab34b.jpg|||7870ca129c377a25===../../uploads/line_album_84-_261211_83-bd3760.jpg|||5f6c6f69d0476113===../../uploads/line_album_84-_261211_82-a7ad43.jpg|||bb8d1e5d1d4529d4===../../uploads/line_album_84-_261211_81-7153ea.jpg|||13feb19eb2db5858===../../uploads/line_album_84-_261211_80-b8f89b.jpg|||2fb71e5b06978ab1===../../uploads/line_album_84-_261211_79-04a580.jpg|||e5100a43bb6dbd11===../../uploads/line_album_84-_261211_78-f0e9e2.jpg|||526011e08be6ea84===../../uploads/line_album_84-_261211_77-30820b.jpg|||0a6834291e01d6a8===../../uploads/line_album_84-_261211_76-8d83a0.jpg|||91fac1d8b06b7cf8===../../uploads/line_album_84-_261211_75-2de505.jpg|||1d25e1c7c6194c46===../../uploads/line_album_84-_261211_74-775fe2.jpg|||f376bd3dd3f6274e===../../uploads/line_album_84-_261211_73-9a2e49.jpg|||0f79bc2276b4da54===../../uploads/line_album_84-_261211_72-9c41b5.jpg|||cc3978ff82753ebc===../../uploads/line_album_84-_261211_71-80625b.jpg|||2347edf590cd2197===../../uploads/line_album_84-_261211_70-10184c.jpg|||a091e7b88787f71f===../../uploads/line_album_84-_261211_69-7a19f8.jpg|||28bf293c002f8842===../../uploads/line_album_84-_261211_68-a636f3.jpg|||838026cfcda5d331===../../uploads/line_album_84-_261211_67-db54dc.jpg|||0c25521f1b0ed27b===../../uploads/line_album_84-_261211_66-3f2108.jpg|||6746dd24f07908d5===../../uploads/line_album_84-_261211_65-ba892b.jpg|||46219b3623db23bd===../../uploads/line_album_84-_261211_64-c5c2c6.jpg|||6e18ec59cc5004d1===../../uploads/line_album_84-_261211_63-4aa915.jpg|||c0c6aa4403e86f7a===../../uploads/line_album_84-_261211_62-5c131b.jpg|||514392e1022a52b3===../../uploads/line_album_84-_261211_61-55757e.jpg|||31fcc83fa12c4648===../../uploads/line_album_84-_261211_60-165409.jpg|||04c18a348bbde310===../../uploads/line_album_84-_261211_59-e103b2.jpg|||fa5f69fbb3dd1a3e===../../uploads/line_album_84-_261211_58-02c4ad.jpg|||525a0eaf1c65f4d2===../../uploads/line_album_84-_261211_57-18d140.jpg|||0ddc75c97f477e7e===../../uploads/line_album_84-_261211_56-639c6f.jpg|||f46b5094409052c0===../../uploads/line_album_84-_261211_55-0355bb.jpg|||900bdec91f3b8751===../../uploads/line_album_84-_261211_54-119b40.jpg|||99e1f136600b7b76===../../uploads/line_album_84-_261211_53-536103.jpg|||238ec224cdc65927===../../uploads/line_album_84-_261211_52-afbe89.jpg|||12015297c7071ffc===../../uploads/line_album_84-_261211_51-12a370.jpg|||c6da389b219c2afa===../../uploads/line_album_84-_261211_50-a52428.jpg|||e6a794f1cc461580===../../uploads/line_album_84-_261211_49-593325.jpg|||62250c0e358de990===../../uploads/line_album_84-_261211_48-29b484.jpg|||6df5417fd4675e05===../../uploads/line_album_84-_261211_47-0cac1d.jpg|||d66728e692965af9===../../uploads/line_album_84-_261211_46-7f3a87.jpg|||b6e3c3f4197faf5b===../../uploads/line_album_84-_261211_45-2f89df.jpg|||f44c9fc989a3cb6d===../../uploads/line_album_84-_261211_44-d6e317.jpg|||1cade4b7ddd2f72f===../../uploads/line_album_84-_261211_43-f4da59.jpg|||45a76400a098bb74===../../uploads/line_album_84-_261211_42-adc97d.jpg|||0f7b85e9558fb490===../../uploads/line_album_84-_261211_41-33a2ad.jpg|||1296fc71a80a6282===../../uploads/line_album_84-_261211_40-30da0c.jpg|||8847b164b0f3ee5b===../../uploads/line_album_84-_261211_39-a66f15.jpg|||92b4779e54300bcf===../../uploads/line_album_84-_261211_38-677997.jpg|||3c350a95699dc3ae===../../uploads/line_album_84-_261211_37-aec460.jpg|||54b00fff10818b32===../../uploads/line_album_84-_261211_36-f7980e.jpg|||cf61a87f7a164cab===../../uploads/line_album_84-_261211_35-0baf9e.jpg|||7a497b02fee9423b===../../uploads/line_album_84-_261211_34-989dab.jpg|||aec9608b3c4827f6===../../uploads/line_album_84-_261211_33-5924ce.jpg|||256c350d9afd9b06===../../uploads/line_album_84-_261211_32-523698.jpg|||9fe2748f12c7ea60===../../uploads/line_album_84-_261211_31-dd3422.jpg|||3988c2dffbae44b2===../../uploads/line_album_84-_261211_30-966b61.jpg|||26a185acd86643e1===../../uploads/line_album_84-_261211_29-17306d.jpg|||89e57cd1333ac485===../../uploads/line_album_84-_261211_28-fbe162.jpg|||bd9f40d8f4b4b12e===../../uploads/line_album_84-_261211_27-57e862.jpg|||608ee31c3d874144===../../uploads/line_album_84-_261211_26-c7b6ac.jpg|||c861703d2f7fc040===../../uploads/line_album_84-_261211_25-01d958.jpg|||79285a071098f34e===../../uploads/line_album_84-_261211_24-c7ffdd.jpg|||3a7b48952948ab0d===../../uploads/line_album_84-_261211_23-5ebd29.jpg|||049f610d301b4811===../../uploads/line_album_84-_261211_22-4cb0cb.jpg|||7d7bfb85a8ea9989===../../uploads/line_album_84-_261211_21-82ad38.jpg|||70642c3d1339154c===../../uploads/line_album_84-_261211_20-d633a4.jpg|||8b4651859348dbb3===../../uploads/line_album_84-_261211_19-dc76cc.jpg|||7c4f845f99918b53===../../uploads/line_album_84-_261211_18-c68e41.jpg|||6211f03388929d11===../../uploads/line_album_84-_261211_17-db87a0.jpg|||7cb61de2043d9b73===../../uploads/line_album_84-_261211_16-64d284.jpg|||88e6f86360deb26c===../../uploads/line_album_84-_261211_15-405211.jpg|||5f5878427b711320===../../uploads/line_album_84-_261211_14-55e697.jpg|||0f55c131aef2227f===../../uploads/line_album_84-_261211_13-441a7c.jpg|||1800c0c9ed7ec2c8===../../uploads/line_album_84-_261211_12-eee917.jpg|||2a61d1c94ff5c641===../../uploads/line_album_84-_261211_11-1cf790.jpg|||08bfa0a0b756c60b===../../uploads/line_album_84-_261211_10-273fd1.jpg|||7d4bd7dd27219039===../../uploads/line_album_84-_261211_9-874243.jpg|||f6cea04861900cb6===../../uploads/line_album_84-_261211_8-1acf30.jpg|||e77a7c93df2c4c20===../../uploads/line_album_84-_261211_7-6b9241.jpg|||0e88419c4b2cf1b9===../../uploads/line_album_84-_261211_6-7356e1.jpg|||9cadcfc9cc9a1052===../../uploads/line_album_84-_261211_5-e16240.jpg|||d17ceab06e8fa184===../../uploads/line_album_84-_261211_4-7caa49.jpg|||51b6226b03f60ee3===../../uploads/line_album_84-_261211_3-2ac967.jpg|||401c7dfd612aebca===../../uploads/line_album_84-_261211_2-4b6e73.jpg|||77dc3a52b737bda9===../../uploads/line_album_84-_261211_1-78d4a4.jpg|||637f995412243908===uploads/birth-ledger-140a92.png">
+    // มาตรฐาน: นิรายนะ (Sidereal Zodiac - Lahiri Ayanamsa), เวลามาตรฐานไทย ICT (UTC+7)
+    const ZODIAC_NAMES = ['เมษ', 'พฤษภ', 'มิถุน', 'กรกฎ', 'สิงห์', 'กันย์', 'ตุลย์', 'พิจิก', 'ธนู', 'มังกร', 'กุมภ์', 'มีน'];
+    // กุมภ์ = 7 (เสาร์), พิจิก = 3 (อังคาร) — ไม่ใช้ราหู (8) เป็นเจ้าเรือนหรือดาวตนุเศษ
+    const RULER = [3, 6, 4, 2, 1, 4, 6, 3, 5, 7, 7, 5];
+    const PLANET_NAMES = { 1: 'อาทิตย์', 2: 'จันทร์', 3: 'อังคาร', 4: 'พุธ', 5: 'พฤหัสบดี', 6: 'ศุกร์', 7: 'เสาร์' };
+
+    const PROVINCE_COORDS = {
+      'กรุงเทพมหานคร': [13.7563, 100.5018], 'กระบี่': [8.0863, 98.9063], 'กาญจนบุรี': [14.0228, 99.5328],
+      'กาฬสินธุ์': [16.4314, 103.5059], 'กำแพงเพชร': [16.4828, 99.5227], 'ขอนแก่น': [16.4322, 102.8236],
+      'จันทบุรี': [12.6114, 102.1039], 'ฉะเชิงเทรา': [13.6904, 101.0780], 'ชลบุรี': [13.3611, 100.9847],
+      'ชัยนาท': [15.1852, 100.1251], 'ชัยภูมิ': [15.8068, 102.0315], 'ชุมพร': [10.4930, 99.1800],
+      'เชียงราย': [19.9105, 99.8406], 'เชียงใหม่': [18.7883, 98.9853], 'ตรัง': [7.5563, 99.6114],
+      'ตราด': [12.2428, 102.5175], 'ตาก': [16.8840, 99.1258], 'นครนายก': [14.2069, 101.2131],
+      'นครปฐม': [13.8196, 100.0643], 'นครพนม': [17.3920, 104.7696], 'นครราชสีมา': [14.9799, 102.0978],
+      'นครศรีธรรมราช': [8.4304, 99.9631], 'นครสวรรค์': [15.7030, 100.1372], 'นนทบุรี': [13.8621, 100.5144],
+      'นราธิวาส': [6.4255, 101.8253], 'น่าน': [18.7756, 100.7730], 'บึงกาฬ': [18.3609, 103.6464],
+      'บุรีรัมย์': [14.9930, 103.1029], 'ปทุมธานี': [14.0208, 100.5250], 'ประจวบคีรีขันธ์': [11.8124, 99.7973],
+      'ปราจีนบุรี': [14.0509, 101.3727], 'ปัตตานี': [6.8695, 101.2505], 'พระนครศรีอยุธยา': [14.3692, 100.5877],
+      'พะเยา': [19.1665, 99.9019], 'พังงา': [8.4501, 98.5255], 'พัทลุง': [7.6167, 100.0740],
+      'พิจิตร': [16.4429, 100.3482], 'พิษณุโลก': [16.8211, 100.2659], 'เพชรบุรี': [13.1119, 99.9398],
+      'เพชรบูรณ์': [16.4190, 101.1591], 'แพร่': [18.1446, 100.1403], 'ภูเก็ต': [7.8804, 98.3923],
+      'มหาสารคาม': [16.1852, 103.3026], 'มุกดาหาร': [16.5453, 104.7235], 'แม่ฮ่องสอน': [19.3020, 97.9654],
+      'ยโสธร': [15.7926, 104.1453], 'ยะลา': [6.5411, 101.2804], 'ร้อยเอ็ด': [16.0538, 103.6520],
+      'ระนอง': [9.9529, 98.6085], 'ระยอง': [12.6814, 101.2816], 'ราชบุรี': [13.5283, 99.8134],
+      'ลพบุรี': [14.7995, 100.6534], 'ลำปาง': [18.2888, 99.4909], 'ลำพูน': [18.5745, 99.0087],
+      'เลย': [17.4860, 101.7223], 'ศรีสะเกษ': [15.1186, 104.3220], 'สกลนคร': [17.1546, 104.1348],
+      'สงขลา': [7.1756, 100.6143], 'สตูล': [6.6238, 100.0674], 'สมุทรปราการ': [13.5991, 100.5998],
+      'สมุทรสงคราม': [13.4098, 100.0023], 'สมุทรสาคร': [13.5475, 100.2744], 'สระแก้ว': [13.8240, 102.0646],
+      'สระบุรี': [14.5289, 100.9101], 'สิงห์บุรี': [14.8936, 100.3967], 'สุโขทัย': [17.0056, 99.8264],
+      'สุพรรณบุรี': [14.4745, 100.1177], 'สุราษฎร์ธานี': [9.1382, 99.3217], 'สุรินทร์': [14.8829, 103.4937],
+      'หนองคาย': [17.8783, 102.7413], 'หนองบัวลำภู': [17.2218, 102.4260], 'อ่างทอง': [14.5896, 100.4551],
+      'อำนาจเจริญ': [15.8657, 104.6258], 'อุดรธานี': [17.4138, 102.7872], 'อุตรดิตถ์': [17.6201, 100.0993],
+      'อุทัยธานี': [15.3835, 100.0246], 'อุบลราชธานี': [15.2448, 104.8473]
+    };
+
+    const PROVINCE_ALIASES = {
+      'กรุงเทพ': 'กรุงเทพมหานคร', 'กทม': 'กรุงเทพมหานคร', 'bangkok': 'กรุงเทพมหานคร',
+      'อยุธยา': 'พระนครศรีอยุธยา', 'โคราช': 'นครราชสีมา', 'chiangmai': 'เชียงใหม่', 'phuket': 'ภูเก็ต'
+    };
+
+    function resolveProvinceCoords(rawProvince) {
+      const cleaned = rawProvince.trim().replace(/^(จังหวัด|จ\.)\s*/u, '');
+      const normalized = cleaned.toLocaleLowerCase('th').replace(/[\s.ฯ]/g, '');
+      if (!normalized) return null;
+      if (PROVINCE_COORDS[cleaned]) return PROVINCE_COORDS[cleaned];
+      if (PROVINCE_ALIASES[normalized]) return PROVINCE_COORDS[PROVINCE_ALIASES[normalized]];
+      for (const [name, coords] of Object.entries(PROVINCE_COORDS)) {
+        if (name.toLocaleLowerCase('th').replace(/[\s.ฯ]/g, '') === normalized) return coords;
+      }
+      if (normalized.length >= 2) {
+        const prefixMatches = Object.entries(PROVINCE_COORDS).filter(([name]) =>
+          name.toLocaleLowerCase('th').replace(/[\s.ฯ]/g, '').startsWith(normalized)
+        );
+        if (prefixMatches.length === 1) return prefixMatches[0][1];
+      }
+      return null;
+    }
+
+    const RAD = Math.PI / 180;
+    const DEG = 180 / Math.PI;
+    const norm360 = (deg) => ((deg % 360) + 360) % 360;
+
+    function solveKepler(Mdeg, e) {
+      let E = Mdeg + DEG * e * Math.sin(Mdeg * RAD) * (1 + e * Math.cos(Mdeg * RAD));
+      for (let i = 0; i < 4; i++) {
+        E -= (E - DEG * e * Math.sin(E * RAD) - Mdeg) / (1 - e * Math.cos(E * RAD));
+      }
+      return E;
+    }
+
+    function castSiderealChart(yearCE, month, day, hourLocal, minuteLocal, latDeg, lonDeg) {
+      const utHours = hourLocal + minuteLocal / 60 - 7; // ICT (UTC+7) -> UT
+      const a = Math.floor((14 - month) / 12);
+      const y2 = yearCE + 4800 - a;
+      const m2 = month + 12 * a - 3;
+      const jdn = day + Math.floor((153 * m2 + 2) / 5) + 365 * y2 + Math.floor(y2 / 4) - Math.floor(y2 / 100) + Math.floor(y2 / 400) - 32045;
+      const jd = jdn + (utHours - 12) / 24;
+      const T = (jd - 2451545.0) / 36525.0;
+      const d = jd - 2451543.5;
+
+      // Lahiri Ayanamsa (J2000 = 23.853°, precession ~50.29"/year)
+      const ayanamsa = 23.853 + (jd - 2451545.0) * (50.29 / 3600 / 365.25);
+
+      // Ascendant (ลัคนา)
+      const gmst = norm360(280.46061837 + 360.98564736629 * (jd - 2451545.0) + 0.000387933 * T * T);
+      const lst = norm360(gmst + lonDeg);
+      const eps = (23.4393 - 0.0130 * T) * RAD;
+      const lat = latDeg * RAD;
+      const ramc = lst * RAD;
+      const ascTrop = norm360(Math.atan2(Math.cos(ramc), -Math.sin(ramc) * Math.cos(eps) - Math.tan(lat) * Math.sin(eps)) * DEG);
+      const ascIndex = Math.floor(norm360(ascTrop - ayanamsa) / 30);
+
+      // Sun (1)
+      const wSun = 282.9404 + 4.70935e-5 * d;
+      const eSun = 0.016709 - 1.151e-9 * d;
+      const MSun = norm360(356.0470 + 0.9856002585 * d);
+      const ESun = solveKepler(MSun, eSun);
+      const xvSun = Math.cos(ESun * RAD) - eSun;
+      const yvSun = Math.sqrt(1 - eSun * eSun) * Math.sin(ESun * RAD);
+      const vSun = Math.atan2(yvSun, xvSun) * DEG;
+      const rSun = Math.hypot(xvSun, yvSun);
+      const lonSun = norm360(vSun + wSun);
+      const xs = rSun * Math.cos(lonSun * RAD);
+      const ys = rSun * Math.sin(lonSun * RAD);
+
+      // Moon (2) + main perturbations + Rahu (8 Mean Node)
+      const NMoon = norm360(125.1228 - 0.0529538083 * d);
+      const iMoon = 5.1454;
+      const wMoon = norm360(318.0634 + 0.1643573223 * d);
+      const aMoon = 60.2666;
+      const eMoon = 0.054900;
+      const MMoon = norm360(115.3654 + 13.0649929509 * d);
+      const EMoon = solveKepler(MMoon, eMoon);
+      const xvm = aMoon * (Math.cos(EMoon * RAD) - eMoon);
+      const yvm = aMoon * Math.sqrt(1 - eMoon * eMoon) * Math.sin(EMoon * RAD);
+      const vm = Math.atan2(yvm, xvm) * DEG;
+      const rm = Math.hypot(xvm, yvm);
+      const xhm = rm * (Math.cos(NMoon * RAD) * Math.cos((vm + wMoon) * RAD) - Math.sin(NMoon * RAD) * Math.sin((vm + wMoon) * RAD) * Math.cos(iMoon * RAD));
+      const yhm = rm * (Math.sin(NMoon * RAD) * Math.cos((vm + wMoon) * RAD) + Math.cos(NMoon * RAD) * Math.sin((vm + wMoon) * RAD) * Math.cos(iMoon * RAD));
+      let lonMoon = norm360(Math.atan2(yhm, xhm) * DEG);
+      const Lm = norm360(NMoon + wMoon + MMoon);
+      const D = norm360(Lm - lonSun);
+      const F = norm360(Lm - NMoon);
+      lonMoon = norm360(lonMoon - 1.274 * Math.sin((MMoon - 2 * D) * RAD) + 0.658 * Math.sin(2 * D * RAD) - 0.186 * Math.sin(MSun * RAD) - 0.059 * Math.sin((2 * MMoon - 2 * D) * RAD) - 0.057 * Math.sin((MMoon - 2 * D + MSun) * RAD) + 0.053 * Math.sin((MMoon + 2 * D) * RAD) + 0.046 * Math.sin((2 * D - MSun) * RAD) + 0.041 * Math.sin((MMoon - MSun) * RAD) - 0.035 * Math.sin(D * RAD) - 0.031 * Math.sin((MMoon + MSun) * RAD) - 0.015 * Math.sin((2 * F - 2 * D) * RAD));
+
+      const geoPlanetLon = (N, i, w, aOrb, eOrb, Mdeg) => {
+        const M = norm360(Mdeg);
+        const E = solveKepler(M, eOrb);
+        const xv = aOrb * (Math.cos(E * RAD) - eOrb);
+        const yv = aOrb * Math.sqrt(1 - eOrb * eOrb) * Math.sin(E * RAD);
+        const v = Math.atan2(yv, xv) * DEG;
+        const r = Math.hypot(xv, yv);
+        const xh = r * (Math.cos(N * RAD) * Math.cos((v + w) * RAD) - Math.sin(N * RAD) * Math.sin((v + w) * RAD) * Math.cos(i * RAD));
+        const yh = r * (Math.sin(N * RAD) * Math.cos((v + w) * RAD) + Math.cos(N * RAD) * Math.sin((v + w) * RAD) * Math.cos(i * RAD));
+        return norm360(Math.atan2(yh + ys, xh + xs) * DEG);
+      };
+
+      const lonMars = geoPlanetLon(49.5574 + 2.11081e-5 * d, 1.8497 - 1.78e-8 * d, 286.5016 + 2.92961e-5 * d, 1.523688, 0.093405 + 2.516e-9 * d, 18.6021 + 0.5240207766 * d);
+      const lonMercury = geoPlanetLon(48.3313 + 3.24587e-5 * d, 7.0047 + 5.00e-8 * d, 29.1241 + 1.01444e-5 * d, 0.387098, 0.205635 + 5.59e-10 * d, 168.6562 + 4.0923344368 * d);
+      const lonJupiter = geoPlanetLon(100.4542 + 2.76854e-5 * d, 1.3030 - 1.557e-7 * d, 273.8777 + 1.64505e-5 * d, 5.20256, 0.048498 + 4.469e-9 * d, 19.8950 + 0.0830853001 * d);
+      const lonVenus = geoPlanetLon(76.6799 + 2.46590e-5 * d, 3.3946 + 2.75e-8 * d, 54.8910 + 1.38374e-5 * d, 0.723330, 0.006773 - 1.302e-9 * d, 48.0052 + 1.6021302244 * d);
+      const lonSaturn = geoPlanetLon(113.6634 + 2.38980e-5 * d, 2.4886 - 1.081e-7 * d, 339.3939 + 2.97661e-5 * d, 9.55475, 0.055546 - 9.499e-9 * d, 316.9670 + 0.0334442282 * d);
+
+      const siderealOf = (lon) => norm360(lon - ayanamsa);
+      const signOf = (lon) => Math.floor(siderealOf(lon) / 30);
+
+      return {
+        ayanamsa,
+        ascIndex,
+        ascSiderealDeg: norm360(ascTrop - ayanamsa),
+        planetSign: {
+          1: signOf(lonSun),
+          2: signOf(lonMoon),
+          3: signOf(lonMars),
+          4: signOf(lonMercury),
+          5: signOf(lonJupiter),
+          6: signOf(lonVenus),
+          7: signOf(lonSaturn),
+          8: signOf(NMoon) // คงข้อมูลราหูไว้สำหรับอ่านดวงส่วนอื่น แต่ไม่ใช้ใน RULER หรือหาร 7
+        },
+        planetSiderealDeg: {
+          1: siderealOf(lonSun),
+          2: siderealOf(lonMoon),
+          3: siderealOf(lonMars),
+          4: siderealOf(lonMercury),
+          5: siderealOf(lonJupiter),
+          6: siderealOf(lonVenus),
+          7: siderealOf(lonSaturn)
+        }
+      };
+    }
+
+    function calculateHeartStar({ ascIndex, planetSign }) {
+      const isValidSign = (v) => Number.isInteger(v) && v >= 0 && v <= 11;
+      if (!isValidSign(ascIndex) || !planetSign) {
+        return { ok: false, error: 'ข้อมูลลัคนาไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      const firstPlanet = RULER[ascIndex];
+      const firstSign = planetSign[firstPlanet];
+      if (!isValidSign(firstSign)) {
+        return { ok: false, error: 'ตำแหน่งดาวเจ้าเรือนลัคนาไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      if (firstSign === ascIndex) {
+        const typeNumber = ascIndex * 7 + 1;
+        return {
+          ok: true,
+          ascIndex,
+          ascName: ZODIAC_NAMES[ascIndex],
+          firstPlanet,
+          firstSign,
+          count1: 1,
+          secondPlanet: firstPlanet,
+          secondSign: firstSign,
+          count2: 1,
+          remainder: 1,
+          heartPlanet: 1,
+          heartPlanetName: PLANET_NAMES[1],
+          isSelfSign: true,
+          typeNumber
+        };
+      }
+      const count1 = ((firstSign - ascIndex + 12) % 12) + 1;
+      const secondPlanet = RULER[firstSign];
+      const secondSign = planetSign[secondPlanet];
+      if (!isValidSign(secondSign)) {
+        return { ok: false, error: 'ตำแหน่งดาวเจ้าเรือนช่วงที่ 2 ไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      const count2 = ((secondSign - firstSign + 12) % 12) + 1;
+      const remainder = (count1 * count2) % 7;
+      const heartPlanet = remainder === 0 ? 7 : remainder;
+      const typeNumber = ascIndex * 7 + heartPlanet;
+      return {
+        ok: true,
+        ascIndex,
+        ascName: ZODIAC_NAMES[ascIndex],
+        firstPlanet,
+        firstSign,
+        count1,
+        secondPlanet,
+        secondSign,
+        count2,
+        remainder,
+        heartPlanet,
+        heartPlanetName: PLANET_NAMES[heartPlanet],
+        isSelfSign: false,
+        typeNumber
+      };
+    }
+
+    window.calculateHeartStar = calculateHeartStar;
+    window.castSiderealChart = castSiderealChart;
+
+    const form = document.getElementById('birth-form');
+    const message = document.getElementById('message');
+    const autoNav = document.getElementById('auto-nav');
+    const resultDialog = document.getElementById('result-dialog');
+    const resultTitle = document.getElementById('result-title');
+    const resultMeta = document.getElementById('result-meta');
+    const resultCta = document.getElementById('result-cta');
+    const calcDetails = document.getElementById('calc-details');
+    const calcBody = document.getElementById('calc-body');
+
+    document.getElementById('result-close').addEventListener('click', () => resultDialog.close());
+    resultDialog.addEventListener('click', (event) => {
+      if (event.target === resultDialog) resultDialog.close();
+    });
+
+    const toAsciiDigits = (s) => String(s || '').replace(/[๐-๙]/g, (d) => '๐๑๒๓๔๕๖๗๘๙'.indexOf(d));
+
+    function parseBirthTime(rawTime) {
+      const cleaned = toAsciiDigits(rawTime).trim().replace(/น\.?$/u, '').trim();
+      if (!cleaned) return null;
+      let hour, minute;
+      const sepMatch = cleaned.match(/^(\d{1,2})[:.\s-]+(\d{1,2})$/);
+      if (sepMatch) {
+        hour = Number(sepMatch[1]);
+        minute = Number(sepMatch[2]);
+      } else if (/^\d{3,4}$/.test(cleaned)) {
+        const padded = cleaned.padStart(4, '0');
+        hour = Number(padded.slice(0, 2));
+        minute = Number(padded.slice(2, 4));
+      } else {
+        return null;
+      }
+      if (!Number.isInteger(hour) || !Number.isInteger(minute) || hour < 0 || hour > 23 || minute < 0 || minute > 59) {
+        return null;
+      }
+      return { hour, minute, formatted: `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}` };
+    }
+
+    const formatDegInSign = (deg) => {
+      const inSign = deg % 30;
+      const d = Math.floor(inSign);
+      const m = Math.floor((inSign - d) * 60);
+      return `${d}°${String(m).padStart(2, '0')}'`;
+    };
+
+    const submitBtn = document.getElementById('submit-btn');
+    const dayInput = document.getElementById('day');
+    const monthInput = document.getElementById('month');
+    const yearInput = document.getElementById('year');
+    const timeInput = document.getElementById('time');
+    const provinceInput = document.getElementById('province');
+
+    function handleCalculate() {
+      message.textContent = '';
+      const day = Number(dayInput.value);
+      const month = Number(monthInput.value);
+      const rawYear = Number(toAsciiDigits(yearInput.value).replace(/[^\d]/g, ''));
+      const rawTime = timeInput.value;
+      const province = provinceInput.value.trim();
+      if (!day) {
+        message.textContent = 'เลือกวันที่เกิดก่อนนะ ✦';
+        dayInput.focus();
+        return;
+      }
+      if (!month) {
+        message.textContent = 'เลือกเดือนเกิดก่อนนะ ✦';
+        monthInput.focus();
+        return;
+      }
+      if (!rawYear) {
+        message.textContent = 'กรอกปีเกิด พ.ศ. เช่น 2537 ✦';
+        yearInput.focus();
+        return;
+      }
+      if (!rawTime.trim()) {
+        message.textContent = 'กรอกเวลาเกิด เช่น 14:30 ✦';
+        timeInput.focus();
+        return;
+      }
+      if (!province) {
+        message.textContent = 'เลือกจังหวัดที่เกิดก่อนนะ ✦';
+        provinceInput.focus();
+        return;
+      }
+      const year = rawYear < 2200 ? rawYear : rawYear - 543;
+      const beYear = rawYear < 2200 ? rawYear + 543 : rawYear;
+      const date = new Date(year, month - 1, day);
+      if (year < 1850 || year > 2060 || date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) {
+        message.textContent = 'วันที่หรือปีเกิดไม่ถูกต้อง ลองตรวจอีกครั้ง';
+        yearInput.focus();
+        return;
+      }
+      const parsedTime = parseBirthTime(rawTime);
+      if (!parsedTime) {
+        message.textContent = 'เวลาเกิดไม่ถูกต้อง ลองพิมพ์เช่น 14:30 หรือ 14.30';
+        timeInput.focus();
+        return;
+      }
+      const { hour, minute, formatted: time } = parsedTime;
+      const coords = resolveProvinceCoords(province);
+      if (!coords) {
+        message.textContent = 'ไม่พบพิกัดจังหวัดนี้ ลองเลือกจังหวัดจากรายการ';
+        provinceInput.focus();
+        return;
+      }
+
+      const chart = castSiderealChart(year, month, day, hour, minute, coords[0], coords[1]);
+      const result = calculateHeartStar(chart);
+      if (!result.ok) {
+        message.textContent = result.error;
+        return;
+      }
+
+      try {
+        localStorage.setItem('smilecat_selected_star_id', String(result.typeNumber));
+        localStorage.setItem('smilecat_selected_star_ts', `${result.typeNumber}:${Date.now()}`);
+        localStorage.setItem('smilecat_last_calc', JSON.stringify({
+          typeNumber: result.typeNumber,
+          ascName: result.ascName,
+          heartPlanetName: result.heartPlanetName,
+          day, month, beYear, time, province
+        }));
+      } catch (_) {}
+
+      if (typeof BroadcastChannel !== 'undefined') {
+        try {
+          new BroadcastChannel('smilecat_star_sync').postMessage({ id: result.typeNumber });
+        } catch (_) {}
+      }
+
+      openCalculatedStarDetail(result);
+    }
+
+    submitBtn.addEventListener('click', handleCalculate);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      handleCalculate();
+    });
+
+    const STAR_IMAGES = [
+      'https://lh3.googleusercontent.com/aida/ALJJyrCpbsyStvFCQ2WqNjHdGVwTEeKlw3gWvmDlpKW7uDBxOIDckXbN_b3TuIfnlgPecw_k2SJJF_aG1FjG3Ly2rZdEjtxy_1rBhtT-DUTeUtQDSuJb-HVJGfqkOQt_AYbOLgoRfEQNYu7rL76Z_SxT6uJnL8jNWjJ9ko1IgsSAzSfL_V0HsWDDiXvdsmXG8WTbHEhllqg_esSj5pyEiY3L2Ii0UaN7GNwgMSMlEbWW88_t6M29bHy4S7dktcA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrA_ih5MoqNw9L29rh-zBnYrljEYisgAOhAOSnSo6n1l5AAn6UTpNK-7n1yjdMPzE7nBqCwoZDpYPBbBVqFnLlUaoZgNcyEUXpSevtVDEmuBQSol3M-nIjjuRGH3wnrweWU_zsdmy-XLUkmAL4D9xetlmR-1Vaa4YNiUH5XC_NWDH9MP_9C_uElsPbtdtVYOutCpn371-Ctqu6PhWQGNTWId36uiPm7elmu0-aBWFtat4MDROccojduIR5I',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCgFQH88ovETP5tEi-__brw9CA50yrP89I_WezMlfFkjEhnrcah8O-OjklLmrkIJFbxOpGLSeYOyXDdzrg24uz_SuO3J0kqObOBkhjVPams3iVvghCUkX_DhSHClowrmzxa2YKfS-tDmEIAD1IKPeyIycgyTTHa117kukpjBSKoLBDVM93ypb7HYlwkfT3pEfPCPCNGjdtUspDuCoOJGS37A98Th59NrOFB2mhn8E3_E8kmwx9Nio4NxIA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrD98PRj2rTpf3Qm_8QTag0je8DiAt_tbFn3myCUd1xF8y0nq6bBlm_ixRwrHycr6O4wPo6eJH-Xu14nz9l9jn0FpXzMgHVwiTBmzBV1HrT8SSm-wVlMxeU8sYl9zZACC8A96434gwpUwGOL53t2BQ_1NQDKy6yVP2GT6VkeCODCMDw3OCw0Vm-JxSt-mJtNP3gBuKgN0c3B9Ka7ZljTIjjhE6NFqZHQKYt5vTMbGCE7Nr8t9-ltCxTrrkA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCEzV1-b8q5WBhz6yRCIxtqVZFevxfZqqovxM0BFf3izLwQOKAP76vBtgYgfl8isHNesrYdc0ftkHGeQnORmTt2V3bONVWdDD76-ZRfGTBTGj_wusACLyhzs19PcVHft5kRpuoyUMvYgBksN5Es4LiPDbkNg3EwnFliXpPCyPiXmGoYwIqhW5o16b8YowxtAhMT9omqzesWeFtlLQK6Q0u_jcmRjhUKFUfP1lKVe07zXf33p4scvi9dBA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAPSDvubcFnVTQR4Fo9CFejvOP1KdR_8fXAqZ5cotwaPTf2RtoT4wYlnhdt_lNwKWikNG2kJly3pOW_gfh2tM8ir5y4BpdXB2_2N89qMYRrzfJrVdQ4heJGxB-vVYQHwPCCtM74ClQn4i_kEK8YXsZXKKX9lABEfJx10P0WPh1FVj9oDGRJiFxJ4Aie-K6OMb2gwxYZlK438TufqauRahfcLw9ZKYXGS5vmjoGfFhom5DZRHk4gzn-lw98',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCNRkeGFkbrVm2ba1gV0z7DjJM81IsIn24u767cAkmrMswrL0PoZROGG2OQg1uzSu2jvs-xvsZc-tP2zY2GExFKjeoydb076zrxnryrS4lGXDUZTO3ZFAgAgzUa75KJgcxuBDEzITc0L0DSs7crNLnilX-DJIcTGWnzRkebnr3vFNme0EN_7Hw4w9OJkx2-XV4Y2IeiOf0Os-VDdT4FkQCUblXaIY3UIGRWCDf5JYuBFiodxOAexZcrA0Q',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDbEXDOtGgl8u0vJoRfqu5x3x07hhEyyk7lfzoyie22gzMuGOCMHqCJPInUlP8h1WOrHx7sz0oZQWjEcbk7ERC-7HeWA3eq7EKYTDzwSSnpHYkGDw5UlODiY3_W5oORl4lOqZnT2BVqfaaiw6Wi-WR-NzDKcU4-T5ALCdtwCqlLjrPSZlpgIxJpEVPMGFDLQCzanW-Sr7EA5oK9H5jJWzNMdacuujKD2BL5Zb9TA-QBLMRZYWCxaYbLe6A',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBDAmMJZdjx15L1rLm8o3pBHaEPfuMw8z9U4REkOgfgpK89iLiFEtyuRljBRYSt20YGg-nZj9j6b8SrVWAFg8paH6QaVilj0zDPn_5jH2VLtObiQw7yrVkrfXh3Abia6P0axT4C1byzyFqSsnfG9yGADdRKMzOZ-CIT0GKatlw70VkPqCqF2Spspn3Rm4KsxTpUBU2PTOlT3Wtf-B2SuewlnjseyshL8YeOy9cpkSCIfsKkvL0h39REbQo',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDft_4gHx2XTbWWXmmz8V86i8x5eroPSwkmcI36CwGnDy5Kr3HwVcV0hpCtBaAzRSPrCKSJNRNRG5o4j1roUFSR21trnm4assRAYEYXa_OzR2aVD3qGwX1_Peomg2FcEAty25CMTe87wWgGdCXb_vr7cIzzuEgqYhuNeh3cuI_zWtksQUXXOQjJpR3lV3WW5seLKqiEN8Z2kp0OS5Lp2ESD3XmbEKT40wXIRXYRCOAkixwkZ8rM76cZcEw',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBUBbNN2C5yTrcagTm79C4KsWbfILDiKrV7fXdJQUcM8v2DCZUUxS8UlaQ82wN5foT1_v9acx6GeU_ihin-xX5q89PX9IILcRD-z9xXAjYgki3M7r2Tkr4PV-VKmfI6GY9yPgejQfZyr3zPmcCUqzDbpQ2L_0qxxUTe5rRExCWEwFAWu42D3tiOmnQf0plD6Y6b8qDo3RKGHuFX4VOe5ODqET4rKci2IF7OfNS0PezNsmtjANGgMeyngos',
+      'https://lh3.googleusercontent.com/aida/ALJJyrD-DgwR8SDYbw8ikn1T-AGUnYZoBB_dP52sQONZrp-i_AdXlxZ-HESrv3tJ5Ajvvd_i_6SqZ0YwvuXHLfGLsj1A9RDJLupPmD_C30srgaZbex_W_2QN3g0dTqcYGmYv0yyLAlfiEAxxm7egnmqC47S3dfiUCkz_kc3aTIaOjuOV2OGEo6YmpIlil0yt1pt3N8e98oQphliTx9EgvVfSmviZk-7RbdyfrDfdqsxAzDokxicGSEb6EhVNXFk',
+      'https://lh3.googleusercontent.com/aida/ALJJyrD-wUjWRxXnvQVw_7qX2QURBPyFxyf9NAhUZixk8DHIUquBlxHnddd3cLZTsu27QjJlri0TELaXWL-oAHM0wSJuQCz-m1dbG7eNzo1ZufC3-vCZqc-eMqt4bGEEE3vBzAHqxicKEchcVl-rQxVYqP5qGte_Zqbzh3Ed80lMHP5a2__4fp1N71JWAWos9M137vS-kK9RK7Awj2kqHtaLM3P91lKfJF8XMs2jfeETeozOYjqUf7RdJUbDTNs',
+      'https://lh3.googleusercontent.com/aida/ALJJyrB03AqWY_3IktPslvjUM3_JfxARODljduBse5kvvBvgm2NYjA9sWHIh2FEpXfPnMOTNYdmwWLnmsLe9GRR-5O9MRNrwEOofOLeNHqSxp51zL2p8npRDo_ts5tUAOdYYN92LKMFV1nL7Dpx-uAVu4QB25hdW2Wvw9qJWquCYPgOKGVSl_tb4PY9sP_4nvFylBZd1IGTAXW1GRfSPmT7j1dPQR-kG1Nonq6yR0rRcdQvh17AXV4Tv9e6hF_Q',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBeDpwN1qfx4SMYF-AWoDsNhd3sALPxNhC6lXTNqg5D9xYZT7WEDxO5eMwtNh0lwqE0J_OxlOs4Mq6DeH11ARoCiFIffIA7mi55xbWNeVsvr927zdiXrD1BansitF0gCiOp8qU-8vJ5D71R_mpvmpsUAVIAKSdK1CCjYn7vFA9vPgSXGKI_3BnqG41Uo4SgyCgPqJvgXHAEQgu0Fedq6cEjE3OkNosz4Xe8to2paFbjFZBTadOS5jrXENM',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCGoDnjkGaUCgjnQTjgZbac-fACVWvStNxbPKEsgA_82pZ9IgvgIA7J4WK0UfZLsKh8v1PfLPhaDDjcgS4fOb6cAaouw5ptcNi4BO7SpXNvKwoLU1SbQNZwPClsw318_vG2597W0qLuX0-6SLgdqtpeZPvgrdrYMRQssP5XF7xizIQ9eRhxgBPUO5JvOG03YxGBZmyTxxeoH665OF5bK8x6sWz9PMg-c8bKm559Rc4IkKKM3n3rGdEhjg',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAgkoMA17LdxowwxWsf7h9sFr-thHmzOqxwDXdh5t7kNJUFLftfD-bn3Hcwk8JR26i-l-IYGU1gEQNe6kSt92eYfGC5XCtR21umrDv_P68_LBPo0l-ZuAm4CVTDmahBuuhc62wuH6A_nG5DpKImMMNV2ywGiKfjIYkW1NNThp7Dni9MFMVAp7jKf8jQszuBb1fV6M1E6waT7jvUZMdmfMhTR5gnZmxo0Fb-1ebX_mHB2nrt4HazGOX9Hmk',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCTpxm0XzFgQy-O3TcDSt5JEPp6auVYZ6JDhZR3lDPKSXoLhxyfa5Zic3kJvN1YBkqu0PhV_maevlUYa-gs_iwV_p79q09T3xrzGpO5x51IAq18KqQ5lZ3OTYe0E7OXY0G8joGWpa5tsw_VH0wjP44CNK9s0o_OYNeImafn0iMfsI2Jxk27ObH51dCGQfhj0kyJxOVDzaoorQ-OV0QOZauYjJrH1Ck9q1Sm8g6DGcK81tpD7LuBsxOOSyM',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCx0w2g7S24i1vdVT-HOvr6VOqsMEBnDRojDZoj0fGGIs4A2jrLpvg2fOmzR0BOpJDaS-srbCUQ9m3MBnhUMw_uUl1EaAo4_0BbXv5A39gDW0m3KIx-ZgxVCfEJYE94xXAbKbrlyD6sfZkuVURAZL2GA45xbQacmo9V9rbkN2M44ehp2qe9TT9Yv3ZSBwvlCjSy0IeTWPquv12o52zIAtPIY5Z4K0NxZamPv1NqlBZ_0Z1LcmpDUDP79gk',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDtZT_jwk2Oj38ZFOKPPkonuf8yVlQeMCT7QWOp1E6Lb5JSyrdGBOGzjBvgJsKD_xqWX5oZG-TIM_LVA9vUxSVvsMB2abcJLn0xdsiOeKwBv_thc4YVd8KB469n1zeXpp-2w8Y28ROdTmh772bI31ubengs92IEnecb9AyVVoTXARezv7BXzO-8cDF5mXw7homHu6lqdQFbDQl2XVe9N-uqi936iaHhCKRUTcqTYG0De9xSetnVc8V44A',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAwS99eN8vxHuoN-cIgQ2AAwud1_Ui8ycxtE2AQP5hJGQKYgmH9QneFBXnyd6XjLX94L5PkxJ7IUUh730n09Sss34MB_xHB6vFCyDM0BsOHZ73J98rDDhhXkfY98gvEKvIRxss0YFuxQDAo_PzUxGfSkfI6yX-1byasbpgIUj05zfmak1eh8wJBB5aZeNumWKdq4Qp_eyie_RGZkGcb1TTBBAHpiZYZkgq8V49hwEEnWZtghJxC3fHRjeU',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCBSwr0h4MfHwLW6QbHWQjJbGu-sRlIhmjerfY53nV81QUKRjYTUaT4TKTMO2HnAa36gwLe-VAw6gsZfTrCtXy8tjcligzLkMDyo4LPg7bkJPbvUrN3j_vEUtkiLrxQoUOixWPMLAkK0SkWmHqKhdoXcXA6MVlMpOT7thvQ0KuQOSOX6L3oiO0Udj9VHEcW7B9E85NtcTUhFTitgetQjgqdwLOusrcE54PdKIWXx3wWNSZfUFxdHGw0OE0',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBw0CJdVOXsZiCGcesXGLegr-fxQY7KbypdQpnEchSdahRwhSPMVBCbjeNj-gWMDqFgxNJBXdm0VF4HTO7KdXBz3x-faWwpf863EC-xjxydM4J_1q2QCUIzXpJkyRNQwKaUasRmGtOeo4lmnwe59url4X6BcWm6WBjFuFv0PRhthEvBGnPzbUfsDdHVAfdNDL7LCcNVzZ2xqtVf7KPv5qzFuGC3QE-ssN9JZXSwtJdvGRZ89Ba5wve4h4o',
+      'https://lh3.googleusercontent.com/aida/ALJJyrB1emxtXO7lH9oom8Bxkn5w4xt0DcijnzBoTCVcKGff9pu-jBX5ZE9fD4UsvMVsRmRa9e_s8HitJ0JymNnzeOS8qxZ1ACmVH8Nv19azI91rk5SMljMzkPCoB0ZblOc-CCjGr_pJZsVHpRI0n6ZyarErzCX03SfDW2kACyrH5di0Lnncz-2HOsyEx2zZeUs5vqcNcJSk7s7eW-Ru-k8ToDtrOIsbv0iBVPoBLIPGD33IlXe3Bycc11I-TOM',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBNdPu7BV4FB00G1Ir2eVNVQAAXR3sY1m_z3dk8wckh4qiQrKiu37qAgSLME1izkvNd0Vi6XU-G9jlrw_mrpIVkUQD-OMbETg1BvMebduWhtqD2sqU6-jzBP9v1WaPvm_oPLptqddl31U1A95vGsvlUA_xgG6n3V4LfHpyljOBfqMGkUL5yJLNkJlGWgik0elQe8YWgNswHB3vdBUwFABaUZD9cSFXj3PB7lEzTC5JORVr8hi1fYCeB8d0',
+      'https://lh3.googleusercontent.com/aida/ALJJyrA_FiQ-M2FpGbt4Qu3WEU5aMzf9W6zqpitTCSt58zRuk3eEfWseqoWW1Ozev8CkfWRZGI3lKTlrU_RAeJ1cYoUVopS3FLOVn27sVvZZQckcGvjj2vpE5Ci-XYDCDNGl7bQIxQLnP-b7tvnZuSfyTjT0lyOIL4bLLYf0ZQKJGRxes1GcpNXOyuyB8-XUrJqkR2GT6Ee_517Pt6hCn2Pu2IQrfk6_hOq7sl3i2MB1FSa23btm3F1A3MV_tw4',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCZ9lNKTXSP6xzkhAO7It4qbC4u8_IHlhM4HE5t312KGlfBq_ZFlG1jwYTzcVYbmuxubVdVgIonhYI9K6cOoPtJKBZSJKHDytEaXvz3ycEz5zvRGlGeHchAhlp5wlbvXfWzmPfIDolD5nNkSJM7uOPChTOfVzI8PPY4mqC0Swo5xP4b-MxpTsYBRXABWBinLOafcgmb8KnzB2T4t08yQ7y-ZjYkh4Hn5mhOH3jutD-DAxsl56cAJhKIM4E',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCiBr47fzsBWuBteSvWPdlbyFhZ51VY-VpsMsoowDtHa1VKyWUr-jNFozh9X1_Kdq6Vfgqij5RjKf_h3kqBQihA3DDxlW2h3BmwEqwY2Oqod2pTHHoUZpBociyJ8B-QBytjttEVQecm9z_8kJ803lmQq9a8BC0YnubpoDDXw1ZFOsJMH-JzuNuJV5Xv03bOCOI0LI4aSxEAbKk9PY1PtlvRq1g6DfPrxUGMK44N_eiQxVysehUQe9lXBfY',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCXQNL0s89Ae_sVsTIAPNIPD98LbO8a5pT9jBzC3jWqYB8vfnuKYXfWxUs05qz9Z0pGHiFqIvGLolzh2H0LX_z7Qrv8s2osDQj3AdXf_vjs2TemLv9TFQ5v6yHuYuDhvrw6KIkp8T1vpqfADhivUFWyvhByA2XNFFb2scOxBe2bRhk1QxQymXQIJEaFtkvaRJvzlNAX9b82OUIXvoxZ_UtkUNo_jPvoD8uylZhImGU3yIjKmd0Iszt4UbQ',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBTnwEIO9eUgMD7zgkkpjwvZwNPU3jWeKbDVpBf0jA18enwoOgNbQq-r1wbAzPr12JA2nzsRrHpR2qDa8bHhw6oZQBvTMgpMuWboQBPQ9cWASQRTl8D2lGNWGvYxhtOfgxaL2OpgcxrtWST7I3-BtSC8zmTllPAhbdTr_rUujEEZx7fPerej2bJKZWkYGZ5DbP1bgG0ESxDhxpdsQkiYwcjAAlGPkXnKgIOolv5YUSxSTJx8mlMBeCdcQ',
+      'https://lh3.googleusercontent.com/aida/ALJJyrB3ukgx9dVPa883M6pqpk_0C4OYtSMGrwrVOpQo4mZinIpJVbiyDNZghVvEKqIpWbjIDULZeLlhu5fx0-3B5Dz40aoxN4FizIQaGiAS9C9O06Hf7aasAI2Ns7jNnPpHmGr8iWX33q-QwJX8WAmNaY4cxgO8lwqu5ZvROmQ38jJn29BGxrc0k3M7tvIhV43CGGnYOgwVNmubqpOhbxIui19EE64I01WTgj-gx1BTEJhkOu5yrKjiGCEPSOg',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBJ_DfgP7bj3J7pEUrc1HvILr7_B8jee47Tc-TNyz6dpD7H5Vt6SUNOoDngkGzOnjZY4MAR_hmFr3frVFWimz_3-hLi40B6kSZKPnreZBTZenhtV6mTGHetH65nMPOB2FatgYOcNPLl3OmpKl16Ay4Z81XKY2XcPaBoDC8dDHmRH9bR_9ZxoSYxMu_5RsO6Zmua-GP4mOeMWpanYDShKpIwkcl0JuYz14WoSdOuWdjWiLbmjIVgcDfjKlk',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCjwmGI2XEjHn9-MkChh4ssiXoE3kwSaXonJGd9GvZTZdS6CqCPN69CmqRkdHdfQgbHlqFA-cRQgPimxclHbTVaFrskYL_88-OY9m1C3SHbxkFkZYDffiQYqPIoS-26XSFLTQVXXrZnFdhDk-br8FXTfPiszzaUOK6JQHmYyUKkXULpx-4vPOtAIOUPdSoO2chk2WBEnVFlcG_37PKCVb-NC_ls6mUjhtSPu6C6N9KCwuuy77AW3aa-6_g',
+      'https://lh3.googleusercontent.com/aida/ALJJyrA5RiqfdS5nzzudwWR8n9t5P2R-m9BCCsk8iroVdaS0wID7lXdit2ey_76Y_TBy9Qm3Xj47nFJdH8tFX649V7gKaby1navQybB8fOLkXsuL5A6bcuP_sgnK0kh7WLslcLQyw6rMsVT_Spn7yARs9KPhyPhjG_xSlBg-2ynIYRPOAEcFW-ngjERNKdr1EmSbBTC2xaOZiDLnLqjAH3ANoQT1nB5DBwUnhuTr9TMN8SUJoUuasvlQXIiLEY8',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDTLuHg7JC77Pnb_dpvCWwNbetMeYBx2FJ7iRikGMf453PLO0mIqYAYThIzOOLJMtE_eje2Ml1ug2VkI_Qjd6I3HZoiZAdapIZuX3Bblate6b11xkfLlnr3ErSa08WgdepIqnt6OxnMD2B7kY2a7ckrSswr5XQfREQH3qUPA_bxdLzzyFM3UW0CYvKbK4tHKeH4djFVYJJLioVOtGvQXsngrjx-XFxqwN3AlR7pjluALV0P5HQKPuqPuk8',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCFuMWlHVq9CcrSijrRe57X7lISpBZ84BGcGiJSmgz9IdCiMNXWizDFCs1SRPfRJu2_KXzZ0ZuD4yLUS9ySaEvJuqTTCyeSOhMhYqtrnroED64cuYz69dmjL7tVLhRiVig3LsPMsWKKkmpAt2O0iXWwWV-QkAKvgG1B9S-qGo7xDGbJIguLyMLni5qriIDd-LZysc_Oc9PxuP1OYaPJVtJU_KLXCwmQEkNxtiDUw-PrEIaT05pQGIP8yOM',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBAm9LqCmXGmw8eU3HqzZSSZSnZdQ9EvnW7pnc_sVb8cGK2gJNfAaSnC-mk8wd6RpNq_BP7ctKpd0LtDwf0BO0AdhprIFOwpSZ153_8btHOOeizeA7SMSn3tNsED-R31BAjEcNvHrzHbfvW-po-dBsB-hAmj6vJ9Jkos6UHOgj3GVCHriCtuqsA9O7Qh9wtddtal88M14HF7Y6_HQ2pa0LWfq0gKeQDUOuhqCyHd2Rk69E6uEFNzp1bzIY',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBWrKagYLlYLBJauVnM4MibgXZVjE2twDvuLiFKtnFl6fs3F3GBtiAPiFyJ3WSPx8IonT4cp_O7Kms4axritcHQAY-wjY7GT50pYnzxPfR-MwyZI3JNAT8ca7C8f_nmg9IN0R4k-8sfxZvxZlCXMfBewDOUzRC67HOUK1xFMUZP7tJXTKbRQ5CxKNK4Ac4e80B4n-VijCFaLSPyM8-An4Dy5pCnLObEnpKC1pEkCr6wqrpUIfCm7aMZyiM',
+      'https://lh3.googleusercontent.com/aida/ALJJyrByttQhhDyWZl-ejwh2LLtoN-jq6OH9LdeO4NTzjJJBBx8AQzX1_4Sgo_UQ6S9WUNB8umd8LmdpJp4Km_ONcIOKu3ynTkMCW5E7zETllYrVKN2R8F4cDdclmnkf9-oWxL3p9SFSEMJMCom3ebw_aGL6P2K-H-E_9u5Wf8sgrhr-gEEcjB_IkdDifXbmorJhGpKHKARY3CJ-7Hf6HyHjWnAjYv0jWwjYigrJDwc5_vsGfH2HFKhOQnLV3_E',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAGHazd9x6O8pr5D_WiWpmjcP6qlHOvoEeVBhqk_JxnYiyt6B9QR8xq0yB1BAIl25MT4XXvrcAaN7y05JAUchOTAKnfW7JjoNphPgyNTIeZ8u-tdZJtP9qrVsuoHwMFuXaYjQ6deCRlrnEHDf0pH9Lifr-NZLLkl8UMMP0StPiDeeuXEBGOblDwTDrLGv4srYS2mzKi2QeWciMCk8qPDkyghHFO3G_yQDvN_i_1znqBx5HqLkzDMZ0q1JQ',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCX6AHqHTwJq7Fe-gRBXemYcizxuaVe0piZ0ePyJYGxpVyB0NR0ev_HFUNl6_FcpgW_4OiJtd0Ebp6AGq6iBxUgfhGJvmiLSnVhOSc9_411DAu07Mu38sw5F1189Y1Jb91hTxH8TXsa8D0jEUDdjwePLeS6u3_XdFwzRGNa0y_dYwzDCnKL0-py8IYKCJr83O9V-tU7n6Cd9LCg5Dyfq9a1t_C9NdN7lKu5ADql9UsHX-Oh48l7JHQYnA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrC4VX0GiarEJY-fhKvIbW9Hzsrnq55froGhGSv8-ZxvWTpGnxi4YeCIPu_86lTkNpOi2UASVSgYV5-Eum8DxuhmdRJU3XUK6pgyf2SwAnpWOCp0HYQk3wYNS4qhvRSMLk47NONPrNYbgS-b5YgD4Go--hpqrlktGHJcyaDjcMezsByTc78W4XENePvOZXqqOAHLsn489nE8OSJnmSf1f33q6WtzJ3flKZHuKyWJwBdkM-8N9JuQeDaTIg',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAvUbdXRW3tVtDkVxL220X3knLVWtu_EuO8_bFWyyUFkis2eQM-2kJBmk4jm0E1DkPnO7ZkrUXAjwSrRolmXSiKfuKWsY8w2Y_kD8zNYOvGqsyBE-KN55DaXfzf--b7H6neibYNM2q-KqYq8-OpRMY4e4CA96U1XgvtGYeqGH4C-4Vw-pSnXDK3icztOhkh6FM2KeQn5-fEjd49yqNyf3GribmCp_osXlQPhyB6n_v19F0KCc00Fe7Cfg',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCy5nrchJsnY1pH2Z3k747XlLbTIDkzEu5ufEUgN66TpT3zv-_8GDyItAlzqaSk6GY_zbkKLosu8_nZv2ndoNDiJdteC9-Az2Yz5phGUcATBpFbwhrQh33UADW4ZCPak2yDhsrF1rq-1icakeztqUe4jlSQEx-kT_x4VURxaGhu9BstEgOs2KHQvINReJXCMvTYrzL9P-zHQqgxMw-J9kUy3hHNcy7HlCR6azFVhMgqDV6-6fnfuMZ9wcc',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDMooPOXYRokbwUsLuljHP6IKIngBHnk3Za1W3rYngMNziN6hSZqhX9v__fBnc7l-g29vjPXAsXNsF16BRih1aoapwW-6IwlNOuvFQooaqDHUCVCEciS6I56t36DuABLpgzHXddbRWvD-CV51uKpS5SzEONqoHjq0ufKNbubpjyYU-TpUlNVBZeIrQSiUQxovUmnOd6DA_fqszzLlgTWPnqECjcjYdtNMCmjlsfuZfv12uPz-y5x6HY2PA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBwtyUPqvFt6S3n-iXCwk9BJyWNc_LGHl0D-Ce8YJohp47_AjBRt6UTQxIKRZjQK7fd2hK50uI0kGm-NO09D-AOIhSDkAR-AkKoBxpjng8S4lOWwxDOXfTdeGbnErMu7PsqA3RUBhJlWgPNPH96-NIk_FPkKdLb6qkaTYpPW8ScqYKnd4yp9YQmL1C4HlFbbJbXAQCZxo8AyiyK4Fkeb-KlCi-C4PIJ_RFJeToxqqg8eS4ETRl9UNEv3EQ',
+      'https://lh3.googleusercontent.com/aida/ALJJyrC05peT_1T-wFCLybxulan_hpwGIYDr8u8g-wkYd9dEOuuGHiMU4JP1xJ-SQoYOxhCFO91yDTIZK5iVxdWxAg7tYsR0wgAQIivAgVyfW0aNeSX7iSBVJcl4jXz4yuci0evsfPLhFm9pgdM-FA4PcHyslJW9j6ghEm7745P5-uRsipN4-nbsk1e3RpSAEWg3pfeJLeB5NK5eFC_wiBFvRBG1K2B7VFQbytgfnLeyos9TddVNLjmx_JyUGsY',
+      'https://lh3.googleusercontent.com/aida/ALJJyrA8akYV3g8NgUCEdY77kYxZuK_NzUpHMt9rbsbcrzzeZqVm0Ncf-LUSUcaUCCwprZz0iS0iBg4ZKgTxXVIloqQUIxjtF0ser85_i5x-KTWNSGJAQLy13Rqt5XNRF0YAU1jNnFgas63xk3ptfuEAHhROMIrVn718UE-YC2FrPA_Cg7cUoszzAf8sSDqoavKlQY00voSBpRnlXq7cNos9op5WnJx9KfaHTscPMfJJkfco6lHdr_Qkpe6mCrQ',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAqbBpGBsmv6MXYOKmVz3rqxdN_GFlZ-Mygi3tXg5V06rhtGx-KIH0fNa8G2AbVAxdZ9zIECrCKqBTWM9BQZq-2RaaH1ATLAk3LWMGuGhnHvXCWszbR0UMr0xDe2d8qcP9ns8Asl88cejiZdwQ6ss3afaZ8_8eF2mCDte8MmplUNZtZaAOZsOlw09ovuC7GlTmkoFXdiW2Bv3qfWH-OvxYk-E1zFx_bCTVm7HvRWDv25i_9KfO_SgMDlQ',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCZWETJdf063bk10Mk0DkA4UdbwzW_m7qTy3R742G1l2HH9gBX3SE4HIie00VSfiyg99wP6savO45nWrIcPXojvj3WyU9Xh50vWvJ7G2_mh8PC0siIoBjJCzLec1aUrKMXDjU6uk0Bruq8LlDZAFWqi9976Y5LNek4lNHxqSAOY1fWESFvT4FXM5OCKn-EwrR1Ts-RCLslJTIr_dgTOrJoJWbLnS3-oy9gmujlmuP6Zl44Yv48qQZwnZ9I',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBMSOSLYlrhMr73LoNw6fn-R0AEnK1bNGcdh8r165JietzaxDey7u2n4aDBHfI9qgGekwGSsCG4fdTFZ6yvvUzF4YxV0jK94WMAJrrF2bVrPzikYxAcm9x9bgTdas3GREK3H86VU3TI626F6GkcJuB_Kgpk48eIwvT-zwvmeQ_YYLRcO8a_KJLnDxffg8UrX7e6Hb3yUOfUZYBkR6PXjWtZXv04gRtS3oz70RVLf2Ov4HH3mqToVwpRh7U',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCrvvfADSy76qb6kzDcuDkYr9_HQ41sUdJCh4onrfSnJh_He33aNsYIA-HYAAF7z5t_HsSlMdHr6lvKwpICVpx_sLL4Cifl8DgEIz-HPjT14hhlAf9dwXfsoPEdHFxa0UmVOilFXAKaIfHoTElMvJAeAxHHLwVmA8UDPQRhraLEIacgc4EsPvaueYIn_RYX5WsHqf5kIuhSfij-eaA1xpt0KVHzBTv62LU09pUDwMr4GqiDs97EYi6cnoM',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCnCapeUS0p0gichFk7fgCtZOUDG7jbdrpRNHq8YsSK8Zaq0eHL1QPGw25hjkoqk7BPrZdIZB5kNDacC8p0XVlCbbu6LhNxY2gNoc4PVjyzpP2BwiA13ONHi4pHYTpLHtaHPUs4HBbHYRN8aBd2L8Dv8RbvYE4tfBNmL1QC16KkqVvpC-urFUf37Xn1gWcz2ZW2aIvq3nMLlkDhVFeuwJmCwxD0KMqHrumXYFaP1xJaRvAUou0I6YoPZg',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAtgNi3xuC0SwO2tzd4HXXCyuQjTfIxSK5UIKQtFNGjAgRBkM9kZsRWIblCHJLghMXYLPzxs1o2PDvrwgXFdMloukPU--JXxB31gzll5DNbSRosLLWF-FHT1dz68hIR_izvLAfb4PE7KDCOedjWkf01h2Mf1yJqeidblNYSNGFeCn_JEn-fDqrZaVZe8My5l3DyD9AXuvO1jEN-xkEHzSUlPeBcHipUFfJ7IYq8BOndgizzeBQzyOsdHc4',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBwSEFEboT1iUBUuCg_lY0mI6GX5tRPCxMX8BB-PW1f78dSmG2t6W-jXn8jqw6rrv9SwXlI4UeM2WpVMYq10EIQ1dff7eLQk2yLcNDO7cMr5i53xQPGLjT9bWixD8v_sdfv2OqptdNkQN40sCaLF4HvgNo3tHxqg2MK5oNn-g2HS9ZfESygXRYsMxB-8rur_2VEeb4tSmmZr5XCsuZRGjqCF42n9GiktV6udWzksogi6Ft__VKGUgTYx2g',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCe86icBlPTSleh5VGAQUVyWj5xNXbolg6oUfuH05WUq7XzRaS3JzVoBd3Tpr25Dp9ekjKGZr3d2w1Sfe6V0FNnRKto1zRTpsbtN_GXGLFL64L3iMfiP-eePL5OeC3YS7Xng9lqFUb_1KwfhppNKYTOA5Pi6neLRcxixNlZpf-AQxEUys-3V-Zw7ydu7RFgdKOeXufU7s9Qdv2Nx2dygwh7IXmK4P4pjtZUMpeo0Zsy9LOlCJCMTNBcuA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrD8fKrQKaOkDOl6VlSrhdoV1bKfBvxPUwNl7WYv14F26z6JZlT3wj16RIShBbQVSwc044nhCcYqN1FENyi0_-52yIFQwnPsGzgl9XNgYupobe75CsQ0JYUCP1lSFYwyI2Dt28MleoXJ-uGRd2XccdfOJN0wiaDGXhBkbYQiAgncBz8C8bLprev3YQywCZfdOglqgT6Uojl-NDqM-Lw7kopuM4mZcMGsiloJZPoCvcEYOys4IzmAMiwE',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBTPE7lWsNXsvw4ktpckn8-Y7widrCaroQe17gxUBrNaVe1HaQoR5ZqGsSabujQzk4I0y8CfswGnxb0e-sFI3IX97RIt7XreEapOC_evTyIHxyAokbd4brroiQ2qIIB1oQJ-t-TpFuWnSRMZEV8Ke39u-PmQVPxPnA1tmqHMXB8Rqjzz7scq_MzMUKLkkYIOQ9wUrTdHzAYq00QU4pWez0OrO6ieIMRbCFuyqPedLL1F5F14TEazY-vnYY',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDAOYfvqlbus7llNk_l9Yur3TGUTJq2ad5_aOdcLI178Hzk9dqSJ9IzFcRRTIuPXWP8b2tiHcYMXElZCJ2x1c3Hl1GgNtQW3uRAScCSGOXE0PERs70s7gcbCXvuVk-l6L-J1IA8MYp7dabmig0E_FUBpvMocBOBvLN5CW0XiBmidMCxL-5m4y4FgZ4jHpZzQTsZWVFK1LfiqX7eHxgdRBMpE0UtsTVO55jMFi47CVe7PXa1Vybduk7-TD4',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDiDM_ulg7NiypsAEUJWDeg3zANG5QhMsa2H3jBNyb93EYkcUHz5Iwh1TlyZI5IVqr3IXNuVKiPTKC5OekCu8ahdaUxscjkYAdDdICnnbBidaPCDXdqyvsmI8DjCOL9awGCEFPsY7cEHt76m6R_RlTk8h9w3_OVCJ8eolBbntsBv_tajq6pmuDhLruSQwr4OtFj-GwVw52RqUSpqKAQA4egQaCyQ9GEbOKkiiPdQJ55-k2rnnuVhxO_Zw',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAPGoyDJQnzXv7F7DSinKHdZ4rcHta2REI696BFWK0hOHC8-ajC0XfXDfmMAeWmS7YFyl2xEm4LutXB90T0qR5LRNhyylQIIPigeNnc_7_rnY1MubZ3hxT9e6VJDVpKpHycOWCh4rcLL7zPdyk1cUsuMq6Gitlnw8Umtp5j_h0uTsXU1FeIKmRh1Ld8WkTLs0Rr1ikRdwf3rEWWqjKIR0i8Jk1FqoiiXpDV9gyODrd5vFIrbKQRDVPVFA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAKNZmA_YT8AuSYN4Y-M9piJD_ORQYjjzLAYx3Algb8pmajJa4QpLEovP643Eav4vau_9SFC8dbh45fPatbGZlqdcXHOORsvT-X92lz3kU3Lpt_uPOY0C0IOeXC9XdxFzj_edC20S4uAkNLgcpyNcqvgsXEAZJnAr2mbtHSBKthj7Jb_6UTdWVI0AgjOaa8zLoliDcxueFPOADfuYZVt0rsdc43s2fOv0QwULtH7OsDAYJUvv90xRUTNRI',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAfXO8gAvnA64jH9GqzSaChEIDoaQ93Wn_JBU6IJWM7h_s5X4lqP8wFA1FAVVUTgZwYT5Yet5st2VxmyWLn-E5A5vHDE0L7r381UPdz51bt5w52TT6J0Vmj0NlKxQijNQdWIRLdarSCxMwjovtZw-hBOCBy-mjD6jr8oRIgc5e0csprQIBcQdU1q9LOyAr2L_X8DmkGd8lr1n9kjezQaworgk54jQg4dkWMj0dt-DttMLPFsw2uWajloc0',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBf_uj67XU2UcI5Cp8xtALyiyB2Ymos4mB2L_pj1afDXLXUsg7NLoKg4eVWpZi6eAQ3nwhsdF2t5RqFvL8PT-ju8EECJPRcwQSatuONFemGKR4BkyP7otU5HmxMif-WxA3iexUbc7hJJYALX0lnoCm4liImFoGYmHXpK-VsCkjjSEOGi3D1ivLmN_xKDUgzYkLT5RrbqU3mWUn66a3onhAktKUgB5pY2az5oqo_p16vKhwSmHmpBndfOy8',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCG4dkHpkaSL2M6G02Wk-hfO_beA4OIXp36WsM_rvZ-OxwU5rrxDPeVhkl38ke9OJr4-TZswzrrovf0PIuHOBvGY0IgBzRK8O8ICzAEdCQJ5I50lTqzAp4Fy_gxFbidTVq7W4onWSsRVjSTfe6zcBxNYX4cmLKH_I2lDXLD8TipxsHuR11VUOFEB92pcIsXaH_EDRRpW6i4CterEaJ_Lx5jH7LXfxmKMMJM0cJ-t9F5UV1r43K25Z5ebrE',
+      'https://lh3.googleusercontent.com/aida/ALJJyrC33KH3KNffOT1pyVr3okVr1ijfeZ6OmAsrAmTliTYDccOF-5VVFfIa2tsiuH43-Pv-Eyj_QxCXqf4i_Iiixs7RhGdsLTHfNt_uLjGcDzaRjM3Z4AyWZgDLU-rgOLlAzxi4kxm_5dRQMrvhArLzPiZGChZyufA2GpJcES_mQeMSq_lITxplAJIy75MNVcDLNDcgNn6VIgEU1SZxGznXNuQo74IYzWwtOAfmJrNsTaFAmT9tWfOZAziZboQ',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCFTpB9E9SWQMRHOL7Ylc0EiJsWOona2cvG15bINM24m3wWtsJstQW6BwGgMmpFv3VlD_HQ8jmpsRLpNZ9RzPPo8a9Ko_J-6c6DVV7KuF_4N5sm5fxJxIIPMSe0dhfD28j-zdM9BjHhy1Zvdz_XEXWQivQiIe_au57d7oq6nx6L4_if7gE5RiEFSjiHJmEp86VtmUwgE4DyIjejlhS3B9wkRDhSuN5gBt-IyyHXZznb8lrhCxo',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCVdWLH7-6sr7mchPG80mlhdq7g9_UGAJEQIUqUyEfSFIECVUFaj2s_4NK5M-zK5LXWkglI_r9IWZ47fDsCQ2-YDk6wBOT-z_OHbK-jkSx2kzhtzYtSBEf5LYf1W8hBywkYRfLOZ_mOQA0Y7V8oSaQoj3CDC_AYv-UX2pe8bwSu5romx6KPEsBcWorjV6GQ-LL3r8bNldbo2Nit361v_Cyh09o-FZUZw_8FlO4eN3tSoETPGSPqjlZUUg',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDSkJHhP5Hg5O5ZdHxZtFmoryNpMcEGK9mmcTvVqXyJCRDTh47OFsF7dXgIzb3P3DscUPjaa2thRcUYF4nEhCjNe3gkR3Xbij6_uqppAn1CulrXcwceWVp5uqdpVVI5_SKZaBZiYmaN_a6iznorK2Li82dyCvwgrayTlYnjikYrcU_K0mM3B6-qT8dIu5GkV03xmt4dZRzsRYXF7gH0VhT91zBjyfz4emDxRgVlEnYP1zYq02APFc_9Pz0',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCibfbPIBLSKAhwY2HIxs806bsH9kpR7VLnNqnqAkBgjKB9OFWSWOpac1nNuHVh2UHUdlF_skACpykSnp3WBs-oRUDD3SjTdkwac4sykxyIIlFo0-5lXY9n5IjDPKTqSi81_iwiG2VOQ1Nk2uRl5AOSTCVfvS7f_fab6Qc-lZuk_f6f5YQElPr_Ud_6NKxwhkwpDIzy1K0NbZz6j3WrzcQVqJ1muMFgY4qpeVY8pCeLgROcyPpkCgEui38',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBH4MY5elbAHpU-_STSyBWJicf2dFlwCpXjQEwu0UZrJ1s3hULxFGCdRuy5DvIO5LRr_syilqs3qDTM-678O7YlgG91mM19LAcnWVr8nPhUnLQwMnpNCCXMg1z7lHKMvW8qqdE51TjCmZemLqx3I3joAq4V0PNlMB2zgZT3b4Ogq5hUC57RFxOh7Kx-nUsGPuYp16DfQ3mDP5XfkhXx1DJ1xJLwJKt8bQeY6drC7TUgVKrPe5ibXgtEjhE',
+      'https://lh3.googleusercontent.com/aida/ALJJyrD5ODeaX_C1t2mb7prrsuHv04Zc1Ez3kp3DHYl6-uDH8Z3r1ki01KOUyjdHyDWCgca9O19uHxBlsnKc8VWMN9Ua5GN_ABNxeeMAh3LHej70lvpAx4DNhHfo3Ooew-ZDMHz6h-NxaI2ETs4jSd7-r_yVS9oMyYT5ZMJBp88StAJTjPNP_BDCnRWBrW7phlRQeR83DutnWfaNp3AbydpJM39AofZrRX8LSIGrYh0ag_gXZ1uNvL175AahffE',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCstqeLQVn90ys8kZedD089NHwjv64r0hUr0j1W87PjAGmaMPtsfq7ce-Th-V2Yy8Ns2BUm4NniBwYe3-5bFQMKgUZosGNPrMhEaVQi74KK-mV0vXOGm9wIEAqPNkHZqO34wqdoGQNeb1pG7gwVyecWLfoK0VVE73r1-l_cZ2gmO7wUiyZI0kwDr8vQmQuKZKOcuGVjHhF4212sjwucXhi7Tf0jchR6ziqv6BR8p6_1rV4vlu2rLV-Zizk',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBaa4asJRozgtrd26hkDX1pQYS64WJsjnTyfAaEliyaGxLFuPQdqgjESvP5dGpFnI9Lqy_hVriUZE5g_T7Y7VfJzzpFiMurZFDqOGXRIC7dP7LAE1GPvXi808OQhq1jc_IA29vlvdYJfB34A2VfqJ_OeSqt8Hg_BKrzOIxAca61880bJ8J5S_Ts3E585VNhYhistTn9arBDw2xAWDJtlHm0GbgtZqDUMWUZE2Vn5u1rw_oFbO7QSYLUWw',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCxgRkcDeCNuqj-4AgTldor1jlnfy1_SfYUxOCyfNzbsrYFBNEVCTZyl36wNJTU3z7GBlcD4e8BtnXRFqj12fHguRo9JGY-9wbhJBLWjiuGk-t51DUXKDYlEP2f9smP08BhXNZidkt3RciAo3RHsMjnDZ5yYhwaeoBQggYFB4AzGNWMtFr9AD4IYBSKVWdxMaR7IgqTTsMz_0FEKSPodtUKpgLo49LVsWRuC5f9ku3xU9k3Y8dGVXwHA_E',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCho7JVifT63_3tZWve9f-IvoLb3gsiBuu_yjt5zxHW9h4B0c0_SIKF2mHVYhimkOt7ujpKb7oHblo7kf3hkdv6iW6GOjzX1vLYMfTiABsBlnEBJCq04l89DdPdwKvy-P9WQ6vdaWHJ5yaHnI0Emmzfy01BMmDrdccB-TReqbEysVyetkVODDyHGs1qfaTGeJqoxj4m1AxoyigOcd_-m1ClIzX64JacDnyiypaT1Yz1CvjtIRjRHaTO240',
+      'https://lh3.googleusercontent.com/aida/ALJJyrClivRmQL_Ry1RIW05yrk28Ym6usygA4a2Q8cjyWQmUEHqIAXX3WJpHRQYVAiWY6GBqojgy1wS1b7_WegQN_MYfLFYbb4i7YUa3qk7ANQ5zZqv_Pm7XNWxdaOndef7_4Q_7qv3LR5HBQx9iA9KIxbWNovCJ6pZLKjihpPTuGK2MXwv3tqbvSEn4AXGqYO-hNOIuzlK8zUAFE6fiPDn2AoyrnJxc0w2gyU-PPPdfN6U8EnvvyW1mm_tQMtQ',
+      'https://lh3.googleusercontent.com/aida/ALJJyrA9c-xktQyGAqkNXoWjA-1qNGr0KhHdX9BBjLLYEJRVQHk75-k81xrcYG2q62A3RYBORTwXirN84AxDrSYpTRYWP9PgCfbC6D1jcc3f5DyPhcMVgeOtI9WjPiag0PJnDuFauTvRTU1n7yH2PsP4WmK4Vb9vpuRRUl1y-0GVsIPpw06fMEKi4PuoKbWNqDWoRnn0b3is8g22B6X4K1ZIjEIfHreCpmOo9ppSLzrkMutk7RUeXpeYP-9tf-Q',
+      'https://lh3.googleusercontent.com/aida/ALJJyrCvCuu6jx63bgtTRBAjn0Y6vy3IvOhXCIGiW7185fYO7470LWBP6aLAH8ZLvM7utP9BEMmsZx0NilZDiTapnQg3QmwBgfu0AM0TR_R13-faBrx9pnehmRa2WKdfGscD_-QaY_9cEQFJ6GVSQtyd6QKHbKLverO-u_b7pfjg0d3Zyxn_hf33JLWUakWdM76o8EhgBukOVLbJ2zA-a2wk2WVr7K0ZY4nDlogfqmIcN8A-iub7DS8MtFFrIA',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAjhEaiAsdBRjSDsoYEE0Dz_aZ4Q7_xp9WtJoULzCPSNyu57Fdt3ztq-9HrTaiWQJiWNGcgUygmebAGflU01dkTdOijRssnYMTMBkV3-DUnJHqTgWjRQ1z71eoYG5ovpIPq1eqVoch1-znNNCjNAsC58yKc6jKlvNNtfJ12Qmji43C-QPTTczGhVpcKOwktYgIVa9kcmSHZ6uNWZ0T06DkQHO8yefTx_6xpguIcJLry_3WayOvfjTRLW-Y',
+      'https://lh3.googleusercontent.com/aida/ALJJyrB_LzYHGoR6fl2XEA6tGHN8aPF_rWH03o0IHCDxFRs3v35007NyD-Bsb5rykOwPQBhgDdjr3yop24vewundqlpjIahZihnF0HzVcL5ufaAxWfu846ox4OvSDCCizy2PaZnr_KBcPliICdAardmxBq0E_TdGgpEk6IL3vwCwmx7bcTQjkbOHRSP4ERE2YveFUwX44YGHi2Czs6dikqlkTcs0YZ9fsVEld6TtLN73MRzf8olFScuiIbE4Xg',
+      'https://lh3.googleusercontent.com/aida/ALJJyrArgi08PzV45lymMmi2cozzQ4a0bZip5Pyw4lWIkuB3Hh6wBqXnQ4TrD3sejEBJM68n4nLlF48RhXDWJBMBXnr6GmXDiSOx9xbgON_GA-EcSy8_YwaKivEy93_-abACRgt2VXEUX1Xu0xbJm3wcS94qe48GqsD4AfBIlKs9qfuGka0xwaX2fjeo3qOvYgxe1_arjBzSTNXXKWUonCD-NntSXlHbJqWvTw2uwDZllmBFTCAeNJQ5dUlDu9w',
+      'https://lh3.googleusercontent.com/aida/ALJJyrDcbktbAI-B1TaEwaobtoFlkLfrfwRvEcKXUNIWKsQ7y69Cytp8Hfv2t3b7vLVYsQqG1pXiW9pPNt8TxihdNJ1GGzOnQKE-OYbxrNdc-siK2Zz54kCk7hqKBRxEmVHOlWAyhm5ZIVF4F9R8DPEfZ93ngBf4s2eAwGIJXK5sMIjpn0oQyLxG3uFRmNzJUKxSEIfbwX7jnHjbtuE1UaxsFplG3yQ-rPmMMB1NhNjMBCx0tgcRno7mS5yDbtg',
+      'https://lh3.googleusercontent.com/aida/ALJJyrAoaqN-oxCV7QrSnS3lMUISUtn9UpswYLqv7wnQ0lLujgJHn0zx6O3_r2zvCtahq_hW6kz9ylT1WgX8FPZhncd9-Ixa3tAQ7skYmE4DHcHyd2s23NnSoYzQPEfkxLcdA_3I_nkQ42AQXbM-N2B2-LkuZiuPR8nRMGNar6AnyVjCWH9L8IaWRocyMGBWH2_eBpJBHEkQRPnrXJ4ERlqbmcGaelH7wrhknU-5GTZI90S4ukAiszssAsx3ebQ'
+    ];
+
+    const GH_BASE = 'https://raw.githubusercontent.com/smilecatcommunity-cmd/samile-cat-card/main';
+    const ZODIAC_FOLDERS = [
+      'ราศีเมษ', 'ราศีพฤษ', 'ราศีมิถุน', 'ราศีกรก',
+      'ราศีสิง', 'ราศีกันย์', 'ราศีตุลย์', 'ราศีพิจิก',
+      'ราศีธนู', 'ราศีมังกร', 'ราศีกุมภ์', 'ราศีมีน'
+    ];
+    const HOUSES = ['ตนุ', 'กดุมภะ', 'สหัชชะ', 'พันธุ', 'ปุตตะ', 'อริ', 'ปัตนิ', 'มรณะ', 'ศุภะ', 'กัมมะ', 'ลาภะ', 'วินาศ'];
+    const PLANET_SIGNS = [[4], [3], [0, 7], [2, 5], [8, 11], [1, 6], [9]];
+    const ITEM_FILE_MAP = {
+      'ปุตตะ+มรณะ': 1, 'กดุมภะ+ปัตนิ': 2, 'กดุมภะ+ปุตตะ': 3, 'ศุภะ+วินาศ': 4, 'พันธุ+ลาภะ': 5, 'พันธุ+ศุภะ': 6,
+      'มรณะ+ลาภะ': 7, 'ปุตตะ+กัมมะ': 8, 'ปุตตะ+วินาศ': 9, 'ปัตนิ+กัมมะ': 10, 'พันธุ+ปัตนิ': 11, 'กดุมภะ+ศุภะ': 12,
+      'สหัชชะ+วินาศ': 13, 'สหัชชะ+อริ': 14, 'สหัชชะ+กัมมะ': 15, 'ตนุ+อริ': 16, 'อริ+ลาภะ': 17, 'สหัชชะ+มรณะ': 18,
+      'ปัตนิ+วินาศ': 19, 'อริ+ศุภะ': 20, 'ตนุ+พันธุ': 21, 'ตนุ+กัมมะ': 22, 'กดุมภะ+ลาภะ': 23, 'ตนุ+มรณะ': 24,
+      'วินาศ': 25, 'ลาภะ': 26, 'กัมมะ': 27, 'ศุภะ': 28, 'มรณะ': 29, 'ปัตนิ': 30,
+      'อริ': 31, 'ปุตตะ': 32, 'พันธุ': 33, 'สหัชชะ': 34, 'กดุมภะ': 35, 'ตนุ': 36
+    };
+
+    function getDetailImages(id) {
+      const zodiacIdx = Math.floor((id - 1) / 7);
+      const planetIdx = (id - 1) % 7;
+      const holdNum = planetIdx + 1;
+      const activeNum = 7 - planetIdx;
+      const houseKey = PLANET_SIGNS[planetIdx]
+        .map((sign) => (sign - zodiacIdx + 12) % 12)
+        .sort((a, b) => a - b)
+        .map((idx) => HOUSES[idx])
+        .join('+');
+      const itemNum = ITEM_FILE_MAP[houseKey] || 36;
+      const zodiacFolder = ZODIAC_FOLDERS[zodiacIdx];
+      return {
+        how: `${GH_BASE}/${encodeURIComponent('วิธีถือ')}/${encodeURIComponent(`LINE_ALBUM_วิธีถือ_261211_${holdNum}.jpg`)}`,
+        what: `${GH_BASE}/${encodeURIComponent('สิ่งที่ถือ')}/${encodeURIComponent(`LINE_ALBUM_สิ่งที่ถือ_261211_${itemNum}.jpg`)}`,
+        active: `${GH_BASE}/${encodeURIComponent(zodiacFolder)}/${encodeURIComponent(`LINE_ALBUM_เมื่อดาวใจทำงาน_261211_${activeNum}.jpg`)}`
+      };
+    }
+
+    const ledgerViewEl = document.getElementById('birth-ledger-view');
+    const detailViewEl = document.getElementById('birth-detail-view');
+    const backToFormBtn = document.getElementById('back-to-form');
+    const detailTitleEl = document.getElementById('detail-title');
+    const detailCalcSubEl = document.getElementById('detail-calc-sub');
+    const cardBadgeEl = document.getElementById('card-badge');
+    const cardArtworkEl = document.getElementById('card-artwork');
+    const whatArtworkEl = document.getElementById('what-artwork');
+    const howArtworkEl = document.getElementById('how-artwork');
+    const activeArtworkEl = document.getElementById('active-artwork');
+    const footerCounterEl = document.getElementById('footer-counter');
+    const prevCardBtn = document.getElementById('prev-card');
+    const nextCardBtn = document.getElementById('next-card');
+    const detailTabs = document.querySelectorAll('.detail-tab');
+    const detailPanels = {
+      front: document.getElementById('panel-front'),
+      what: document.getElementById('panel-what'),
+      how: document.getElementById('panel-how'),
+      active: document.getElementById('panel-active'),
+    };
+    let activeDetailId = 1;
+
+    function setDetailArtwork(imgEl, src, altText) {
+      const frame = imgEl.parentElement;
+      let notice = frame.querySelector('.detail-missing');
+      if (!src) {
+        imgEl.classList.add('hidden');
+        imgEl.removeAttribute('src');
+        if (!notice) {
+          notice = document.createElement('div');
+          notice.className = 'detail-missing';
+          frame.appendChild(notice);
+        }
+        notice.textContent = 'ข้อมูลภาพของแบบนี้อาจยังไม่ครบในระบบ';
+        notice.classList.remove('hidden');
+        return;
+      }
+      if (notice) notice.classList.add('hidden');
+      imgEl.classList.remove('hidden');
+      imgEl.onerror = () => {
+        imgEl.classList.add('hidden');
+        let errNote = frame.querySelector('.detail-missing');
+        if (!errNote) {
+          errNote = document.createElement('div');
+          errNote.className = 'detail-missing';
+          frame.appendChild(errNote);
+        }
+        errNote.textContent = 'ข้อมูลภาพของส่วนนี้ยังไม่ครบ';
+        errNote.classList.remove('hidden');
+      };
+      imgEl.src = src;
+      imgEl.alt = altText;
+    }
+
+    function activateDetailTab(key) {
+      detailTabs.forEach((btn) => {
+        const isActive = btn.dataset.tab === key;
+        btn.setAttribute('aria-selected', String(isActive));
+        btn.classList.toggle('is-active', isActive);
+      });
+      Object.entries(detailPanels).forEach(([panelKey, panelEl]) => {
+        panelEl.classList.toggle('hidden', panelKey !== key);
+      });
+    }
+
+    function renderDetailCard(id, subtitleText) {
+      activeDetailId = id;
+      const code = String(id).padStart(2, '0');
+      const detailImages = getDetailImages(id);
+      const zodiacIdx = Math.floor((id - 1) / 7);
+      const planetNum = ((id - 1) % 7) + 1;
+      detailTitleEl.textContent = `ดาวใจแบบที่ ${code}`;
+      detailCalcSubEl.textContent = subtitleText || `ลัคนาราศี${ZODIAC_NAMES[zodiacIdx]} · ดาวใจ${PLANET_NAMES[planetNum]}`;
+      cardBadgeEl.textContent = code;
+      footerCounterEl.textContent = code;
+      setDetailArtwork(cardArtworkEl, STAR_IMAGES[id - 1], `ดาวใจแบบที่ ${code}`);
+      setDetailArtwork(whatArtworkEl, detailImages.what, `ถืออะไร ดาวใจแบบที่ ${code}`);
+      setDetailArtwork(howArtworkEl, detailImages.how, `วิธีถือ ดาวใจแบบที่ ${code}`);
+      setDetailArtwork(activeArtworkEl, detailImages.active, `เมื่อดาวใจทำงาน ดาวใจแบบที่ ${code}`);
+      prevCardBtn.disabled = id <= 1;
+      nextCardBtn.disabled = id >= 84;
+    }
+
+    function openCalculatedStarDetail(result) {
+      renderDetailCard(result.typeNumber, `ลัคนาราศี${result.ascName} · ดาวใจ${result.heartPlanetName}`);
+      activateDetailTab('front');
+      ledgerViewEl.classList.add('hidden');
+      detailViewEl.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    backToFormBtn.addEventListener('click', () => {
+      detailViewEl.classList.add('hidden');
+      ledgerViewEl.classList.remove('hidden');
+    });
+
+    detailTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        activateDetailTab(tab.dataset.tab);
+      });
+    });
+
+    prevCardBtn.addEventListener('click', () => {
+      if (activeDetailId > 1) renderDetailCard(activeDetailId - 1);
+    });
+
+    nextCardBtn.addEventListener('click', () => {
+      if (activeDetailId < 84) renderDetailCard(activeDetailId + 1);
+    });
+
+    (function initFlatRootPaths() {
+      if (window.location.pathname.includes('/screens/')) return;
+      const routeMap = {
+        '../home/Home.html': 'index.html',
+        '../birth-ledger/BirthLedger.html': 'BirthLedger.html',
+        '../star-archive/StarArchive.html': 'StarArchive.html',
+        '../star-detail/StarDetail.html': 'StarDetail.html'
+      };
+      document.querySelectorAll('a[href]').forEach((a) => {
+        const raw = a.getAttribute('href') || '';
+        const [base, query] = raw.split('?');
+        if (routeMap[base]) {
+          a.setAttribute('href', query ? `${routeMap[base]}?${query}` : routeMap[base]);
+        }
+      });
+      document.querySelectorAll('img[src^="../../"]').forEach((img) => {
+        img.setAttribute('src', img.getAttribute('src').replace(/^\.\.\/\.\.\//, ''));
+      });
+      for (let i = 0; i < STAR_IMAGES.length; i++) {
+        STAR_IMAGES[i] = STAR_IMAGES[i].replace(/^\.\.\/\.\.\//, '');
+      }
+      const style = document.createElement('style');
+      style.textContent = 'body::before { background-image: url("https://lh3.googleusercontent.com/aida/ALJJyrDjDn97ow1AHMNwKZsHftzx9iX3dvByRhPRdJhPUzOcW8L7fI_-5Ox_wbtFBpTP4b4S3KSHH3D7bfciCJ19cSjZ2knXQM1dmj1pGMjQ1o123cb-lshtsqqTNZWxdH35LSlw9OMgeFrQGq3zBnafdbzmijMdDNB7EJfcCRwgxlOqCXItLL8TMI2vOfAjgSRNtAHzHm7qabDDkwviMiuLnvFoEqP9MMH7nEX72mia1fYM84ntJHH_PM5vPQs"); }';
+      document.head.appendChild(style);
+    })();
+  </script>
+</body></html>
